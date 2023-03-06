@@ -97,7 +97,7 @@
 
 ***
 
-[**6. Audio Bible**]()
+[**6. Audio Bible**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
 
 ***
 
