@@ -39,7 +39,7 @@
 
 ***
 
-[**2. TDD (Tech Design Document)**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan)
+[**2. TDD (Tech Design Document)**]()
 
 ***
 
@@ -53,7 +53,7 @@
 
 ***
 
-[**3. Production Plan**]()
+[**3. Production Plan**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan)
 
 ***
 
