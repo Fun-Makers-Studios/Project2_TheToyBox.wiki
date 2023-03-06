@@ -83,7 +83,7 @@
 
 ***
 
-[**5. Art Bible**]()
+[**5. Art Bible**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible)
 
 ***
 
