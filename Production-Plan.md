@@ -4,3 +4,7 @@
 ## v0.8 - Alpha version
 
 ## v1.0 - Gold version
+
+# Meetings & Sprints record
+
+# Risk & Contingency list
