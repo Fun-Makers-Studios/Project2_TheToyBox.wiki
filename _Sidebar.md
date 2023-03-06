@@ -9,17 +9,19 @@
 > [The toy box]()
 
 > [Fun Makers]()
->>  [Team]()
->>>   [QA]()
+>>   [Team Lead]()
 
->>>   [Management]()
+>>   [Management]()
 
->>>   [Coding]()
+>>   [Coding]()
 
->>>   [Design]()
+>>   [QA]()
 
->>>   [Art]()
+>>   [Design]()
 
+>>   [UI]()
+
+>>   [Art + Audio]()
 
 > [Index]()
 
