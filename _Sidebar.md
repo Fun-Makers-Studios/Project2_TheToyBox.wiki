@@ -111,7 +111,7 @@
 
 ***
 
-[**7. QA Workflow**]()
+[**7. QA Workflow**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow)
 
 ***
 
