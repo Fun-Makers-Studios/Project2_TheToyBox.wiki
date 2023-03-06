@@ -19,5 +19,5 @@ There are items and weapons that the player can use/equip during the game for up
 
 ***
 
-[< Previous page >]()  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document))
+[< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/)  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document))
 
