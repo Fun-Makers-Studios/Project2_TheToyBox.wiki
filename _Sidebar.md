@@ -2,7 +2,7 @@
 
 ***
 
-[**0. Home**](https://github.com/punto16/Project1-NosusStudio/wiki)
+[**0. Home**]()
 
 ***
 
