@@ -69,7 +69,7 @@
 
 ***
 
-[**4. GUI Design Document**]()
+[**4. GUI Design Document**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document)
 
 ***
 
