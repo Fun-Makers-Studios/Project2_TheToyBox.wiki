@@ -1,1 +1,6 @@
-Production Plan page starts here.
+# General Work Calendar
+## v0.5 - Vertical Slice version
+
+## v0.8 - Alpha version
+
+## v1.0 - Gold version
