@@ -2,7 +2,7 @@
 
 ***
 
-[**0. Home**]()
+[**0. Home**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/home)
 
 ***
 
@@ -25,7 +25,7 @@
 
 ***
 
-[**1. GDD (Game Design Document)**]()
+[**1. GDD (Game Design Document)**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))
 
 ***
 
