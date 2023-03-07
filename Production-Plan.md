@@ -1,5 +1,5 @@
 # Production Plan
-## General Work Calendar
+## General Work Calendar - Gantt Diagram
 ### v0.5 - Vertical Slice version
 
 ### v0.8 - Alpha version
