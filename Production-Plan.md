@@ -3,7 +3,9 @@
 
 ## Risk & Contingency Table
 
-## Meetings & Sprints record
+## Milestones & Sprints
+
+## Meetings records
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document))  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document)
