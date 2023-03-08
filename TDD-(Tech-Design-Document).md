@@ -4,6 +4,8 @@ In this document all the technical specifications related with the project will 
 
 ## Purpose
 
+
+
 ## Background
 
 ## Requirements
