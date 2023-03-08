@@ -50,3 +50,6 @@ This is a college group project to create an RPG game with a turn based combat.
 [Github account]()
 
 ## Index
+
+***
+[< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))
