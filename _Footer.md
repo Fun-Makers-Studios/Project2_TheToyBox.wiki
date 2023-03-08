@@ -1,1 +1,1 @@
-WARNING: Fun Makers is not the owner of all the information or images in this Wiki. Besides, this is a project created by ourselfs and we own The toy box game license. The content can be used by anyone for non-comercial purpose.
+WARNING: Fun Makers is not the owner of all the information or images in this Wiki. Besides, this is a project created by ourselfs and we own The Toy Box game license. The content can be used by anyone for non-comercial purpose.
