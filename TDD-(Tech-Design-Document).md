@@ -22,7 +22,7 @@ This is a project asked to be made by the UPC for Project 2 subject.
 
 ## Tests
 
-When adding a new function in our program we test first if the program works. Then in the case that it does not work, we start debugging around the changes we made in the program, looking for the thing that is causing it.
+When adding a new thing into our program we test first if the program works. Then in the case that it does not work, we start debugging around the changes we made in the program, looking for the thing that is causing it.
 
 Once is found, we try to fix it in the most efficient way following the [Detailed design](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#detailed-design) section from this page.
 
