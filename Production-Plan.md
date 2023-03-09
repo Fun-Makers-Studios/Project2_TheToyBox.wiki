@@ -38,7 +38,19 @@ Sprints are organized over one week period of time. Each of them starts on Monda
 
 Check [sprints table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
+## Gantt Diagram
+
+Once a new task has to be done, we prepared a Gantt Diagram to know the start date, the estimated finish date, the team member(s) in charge of, and its status.
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Gantt_Diagram.png?raw=true)
+
+`Gantt Diagram as of 12/03/2023`
+
+Check [Gantt diagram](https://docs.google.com/spreadsheets/d/1ngF5qFP-6eArYrPfQ4tuua5FkfElzZRwzO3MflL8Xmw/edit?usp=sharing) for further updates.
+
 ## Risk & Contingency Table
+
+In order to try to have the less possible amount of incidents during the development of _The Toy Box_, a risk and contingency table was done. Willing to optimize our working time we have also thought of possible solutions to those possible problems, in that case, if that happens, we would already know what to do.
 
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Risks_And_Contingencies_Table.png?raw=true)
 
