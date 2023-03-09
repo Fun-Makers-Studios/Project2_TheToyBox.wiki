@@ -6,24 +6,26 @@
 
 ***
 
-> [The toy box]()
+> [The toy box](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#the-toy-box)
 
-> [Fun Makers]()
->>   [Team Lead]()
+> [Fun Makers](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#fun-makers)
+>>   [Team Lead](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#team-lead)
 
->>   [Management]()
+>>   [Management](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#management)
 
->>   [Coding]()
+>>   [Coding](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#coding)
 
->>   [QA]()
+>>   [QA](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#qa)
 
->>   [Design]()
+>>   [Design](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#design)
 
->>   [UI]()
+>>   [UI](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#ui)
 
->>   [Art + Audio]()
+>>   [Art](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#art)
 
-> [Index]()
+>>   [Audio](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#audio)
+
+> [Index](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#index)
 
 ***
 
