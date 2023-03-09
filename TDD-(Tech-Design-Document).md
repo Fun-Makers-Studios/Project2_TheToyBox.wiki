@@ -12,12 +12,6 @@ This is a project asked to be made by the UPC for Project 2 subject.
 
 ## Requirements
 
-|   Hardware   |Minimum Requirements     |
-|---|---|
-col 3 is      | right-aligned 
-col 2 is      | centered      
-zebra stripes | are neat      
-
 <html>
 <body>
 <!--StartFragment-->
