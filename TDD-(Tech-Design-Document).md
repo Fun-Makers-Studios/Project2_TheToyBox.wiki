@@ -15,6 +15,7 @@ This is a project asked to be made by the UPC for Project 2 subject.
 <html>
 <body>
 <!--StartFragment-->
+
 Hardware | Minimum Requirements
 Operating System | Windows XP/Vista/7
 -- | --
