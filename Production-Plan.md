@@ -58,7 +58,7 @@ In order to try to have the less possible amount of incidents during the develop
 
 ## Meetings record
 
-Meetings are planned to be done from one to three times per week, being Monday's meeting the most important of all of them, as the last sprint will be discussed and the next sprint will be planned. Once a meeting is finished, everything talked in it will be recorded in a document, this way we can have a better track of things we have talked and it may also help as a guide for those team member that could not assist to an specific session.
+Meetings are planned to be done from one to three times per week, being Monday's meeting the most important of all of them, as the last sprint will be discussed and the next sprint will be planned. Once a meeting is finished, everything talked in it will be recorded in a document, this way we can have a better track of things we have talked and it may also help as a guide for those team member that could not assist to the session.
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document))  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document)
