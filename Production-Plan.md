@@ -26,7 +26,7 @@ As a result, we have a total of three milestones: the Vertical Slice, the Alpha,
 
 `Milestones Table as of 12/03/2023`
 
-Check [milestones table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
+> Check [milestones table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
 ### Sprints
 
@@ -36,7 +36,7 @@ Sprints are organized over one week period of time. Each of them starts on Monda
 
 `Sprints Table as of 12/03/2023`
 
-Check [sprints table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
+> Check [sprints table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
 ## Gantt Diagram
 
@@ -46,7 +46,7 @@ Once a new task has to be done, we prepared a Gantt Diagram to know the start da
 
 `Gantt Diagram as of 12/03/2023`
 
-Check [Gantt diagram](https://docs.google.com/spreadsheets/d/1ngF5qFP-6eArYrPfQ4tuua5FkfElzZRwzO3MflL8Xmw/edit?usp=sharing) for further updates.
+> Check [Gantt diagram](https://docs.google.com/spreadsheets/d/1ngF5qFP-6eArYrPfQ4tuua5FkfElzZRwzO3MflL8Xmw/edit?usp=sharing) for further updates.
 
 ## Risk & Contingency Table
 
