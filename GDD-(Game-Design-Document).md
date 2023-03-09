@@ -1,7 +1,7 @@
 # GDD (Game Design Document)
 > Sumary?
 
-## Game Pillars:
+### Game Pillars:
 
 ### Story
 The players will go into an awesome and funny adventure.
