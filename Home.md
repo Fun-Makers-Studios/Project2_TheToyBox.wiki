@@ -3,7 +3,7 @@ Welcome to the Project2_TheToyBox wiki!
 This is a college group project to create an RPG game with a turn based combat.
 
 # The Toy Box
-> Released on 2023...
+> The Toy Box will be an RPG game with tourn based combat system. The main plot will be...
 
 
 ## Fun Makers
@@ -16,38 +16,38 @@ This is a college group project to create an RPG game with a turn based combat.
 [Github account](https://github.com/kikofp02)
 
 ### Management
-**Adria Pons**
+**Adrià Pons**
 
-[Github account]()
+[Github account](https://github.com/AdriaPm)
 
 ### Coding
-**Alnow Jimenez**
+**Arnau Jimenez**
 
-[Github account]()
+[Github account](https://github.com/Historn)
 
 ### QA
-**Herecto Bascones**
+**Héctor Báscones**
 
-[Github account]()
+[Github account](https://github.com/Hekbas)
 
 ### Design
-**Ari Sevcik**
+**Ariadna Sevcik**
 
-[Github account]()
+[Github account](https://github.com/AriSevcik)
 
 ### UI
 **Rylan Graham**
 
-[Github account]()
+[Github account](https://github.com/RylanJGraham)
 
 ### Art + Audio
 **Xavier Alcañiz**
 
-[Github account]()
+[Github account](https://github.com/StarvinXarvin)
 
-**Julia Serra**
+**Júlia Serra**
 
-[Github account]()
+[Github account](https://github.com/softdrawss)
 
 ## Index
 
