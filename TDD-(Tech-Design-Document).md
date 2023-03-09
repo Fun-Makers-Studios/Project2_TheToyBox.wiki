@@ -4,19 +4,27 @@ In this document all the technical specifications related with the project will 
 
 ## Purpose
 
-The main purpose of our video game is to entertain people and for us to learn.
+The main purpose of our video game is to entertain people and for us, to learn.
 
 ## Background
 
-
+This is a project asked to be made by the UPC for Project 2 subject. 
 
 ## Requirements
+
+
 
 ## Detailed design
 
 ## Implementation plan
 
+
+
 ## Tests
+
+When adding a new function in our program we test first if the program works. Then in the case that it does not work, we start debugging around the changes we made in the program, looking for the thing that is causing it.
+
+Once is found, we try to fix it in the most efficient way following the [Detailed design]() section from this page.
 
 ## Runbook
 
