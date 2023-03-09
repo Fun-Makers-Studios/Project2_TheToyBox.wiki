@@ -1,18 +1,48 @@
 # Production Plan
-## General Work Calendar - Gantt Diagram
+### Index
+**`1. General Work Calendar`**
+
+   **`  1.1. Milestones`**
+
+   **`  1.2. Sprints`**
+
+**`2. Gantt Diagram`**
+
+**`3. Risk & Contingency Table`**
+
+**`4. Meetings record`**
+
+
+
+## General Work Calendar
+
+For the production of _The Toy Box_, we decided to organize our project into Milestones and Sprints, this way we can have all the tasks to do ordered and organized in different work times and try to be as efficient as possible.
+
+### Milestones
+
+As a result, we have a total of three milestones: the Vertical Slice, the Alpha, and the Gold. The total estimated work time for the final release is about 14 weeks. In the following table, for each milestone, all implemented features in the game will be noted down in the corresponding department.
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Milestones_Table.png?raw=true)
+
+`Milestones Table as of 12/03/2023`
+
+Check [milestones table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
+
+### Sprints
+
+Sprints are organized over one week period of time. Each of them starts on Monday and finishes on Sunday. Everything that is planned to do during the sprint is specified. Once the sprint is done, a meeting will take place and a recap will be done. This way we can discuss how the sprint went and solve some potential problems found as well as re-adjust time and tasks and plan the next sprint.
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Sprints_Table.png?raw=true)
+
+`Sprints Table as of 12/03/2023`
+
+Check [sprints table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
 ## Risk & Contingency Table
 
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Risks_And_Contingencies_Table.png?raw=true)
 
-## Milestones & Sprints
-
-
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Sprints_Table.png?raw=true)
-
-`Sprints Table`
-
-Check [sprints table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
+`Risk & Contingency Table`
 
 ## Meetings records
 
