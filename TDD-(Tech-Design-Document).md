@@ -1,12 +1,14 @@
 # TDD (Tech Design Document)
 
-In this document all the technical specifications related with the project will be laid out. This project will be developed in C++ using Visual Studio 2019.
+In this document all the technical specifications related with the project will be laid out. This project will be developed in C++.
 
 ## Purpose
 
-
+The main purpose of our video game is to entertain people and for us to learn.
 
 ## Background
+
+
 
 ## Requirements
 
