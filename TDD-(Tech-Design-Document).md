@@ -17,8 +17,8 @@ This is a project asked to be made by the UPC for Project 2 subject.
 <!--StartFragment-->
 
 Hardware | Minimum Requirements
-Operating System | Windows XP/Vista/7
 -- | --
+Operating System | Windows XP/Vista/7
 Processor | 1.2GHz processor
 RAM | 512 MB
 Graphics Card | DirectX 8-compatible graphics card with at least 32MB of video memory
