@@ -3,7 +3,7 @@ Welcome to the Project2_TheToyBox wiki!
 This is a college group project to create an RPG game with a turn based combat.
 
 # The Toy Box
-> The Toy Box will be an RPG game with tourn based combat system. The main plot will be...
+> The Toy Box will be an RPG game with turn based combat system. The main plot will be...
 
 
 ## Fun Makers
@@ -40,11 +40,12 @@ This is a college group project to create an RPG game with a turn based combat.
 
 [Github account](https://github.com/RylanJGraham)
 
-### Art + Audio
+### Art
 **Xavier Alcañiz**
 
 [Github account](https://github.com/StarvinXarvin)
 
+### Audio
 **Júlia Serra**
 
 [Github account](https://github.com/softdrawss)
