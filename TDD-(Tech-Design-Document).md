@@ -18,6 +18,21 @@ col 3 is      | right-aligned
 col 2 is      | centered      
 zebra stripes | are neat      
 
+<html>
+<body>
+<!--StartFragment-->
+
+Operating System | Windows XP/Vista/7
+-- | --
+Processor | 1.2GHz processor
+RAM | 512 MB
+Graphics Card | DirectX 8-compatible graphics card with at least 32MB of video memory
+Storage | 250 MB
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## Detailed design
 
 ## Implementation plan
