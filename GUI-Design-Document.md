@@ -67,6 +67,9 @@ Here is a concept created to exemplify this and what it may look like. This conc
 
 ![The ToyBox Concept Art In-Game](https://user-images.githubusercontent.com/95762889/224395906-fb5599a2-b76a-463a-bcd5-1f3d0a49eb15.png)
 
+The in-game flow would look the following diagram. This illustrates the pop-up menu into. 
+
+![Ingameflow](https://user-images.githubusercontent.com/95762889/224396864-d28e56fa-a6ab-4739-a5bb-5c2eb321317b.png)
 
 ## Combat Flow
 
