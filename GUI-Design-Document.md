@@ -17,6 +17,24 @@ The menu will feature the following buttons for the user to navigate:
 - player will enter options menu, with the ability to toggle several settings to fit their experience to their liking, including frame rate, sound, and control mapping. 
 
 
+3. **Controls** 
+- player will be able to see controls menu for all required in-game actions, there is also a tutorial if they may choose. 
+
+
+4. **Achievements** 
+- player will enter achievements room, where they are able to see rewards gained and leader boards, such as games fastest completion time. 
+
+
+5. **Credits** 
+- player will enter credits page, with the game developer info, and all included licenses used to create the game. 
+
+Below is the concept art for the main menu screen, complete with all of the included buttons and their functionalities considered. 
+
+
+### Flow Diagram Main Menu 
+
+<img src="docs/GUIdocs/flowmenu.png" alt="Plot" width="400" height="600">
+
 
 ## Pause Menu 
 
