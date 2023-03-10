@@ -56,7 +56,19 @@ Once a new task has to be done, we prepared a Gantt Diagram to know the start da
 
 ## Budget Plan
 
+The budget plan of _The Toy Box_ will include all the necessary materials and equipment for the whole development of the game. The estimated weekly working time of each member for the development will be **12 hours/week**.
 
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Work_Time.png?raw=true)
+
+We have estimated a total work time of **200 hours**, so:
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Working_Time_Costs.png?raw=true)
+
+Then we have other costs such as the [co-working space](https://www.aureacoworking.com/en/prices/), material, licenses, etc.
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Co-working_Costs.png?raw=true)
+
+`Co-Working office costs`
 
 ***
 
