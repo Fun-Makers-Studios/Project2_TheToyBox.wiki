@@ -69,9 +69,11 @@ This is why the In-Game Flow can be split into 2 micro categories, the pause/opt
 
 ## Source Studies 
 
-### **Pokemon
+### What Pokemon Does Right
 
-When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that Pokemon consistently utilizes. Below in the section 'Source Studies' I will explore these games utilized as inspiration and go deeper into the UI thought process.
+When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that Pokemon consistently utilizes. With this Pokemon has inspired several UI elements, and I wish to highlight a few. 
+
+**Pause Menu**
 
 
 
