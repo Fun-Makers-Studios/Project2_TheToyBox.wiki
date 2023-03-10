@@ -23,13 +23,15 @@ This document is a showcase of all the UI's functionalities along all the design
 
 ## User Flow Diagram
 
+![Entire Flow ](https://user-images.githubusercontent.com/95762889/224398215-507c9f15-853a-46d7-8343-e67b25202ffb.png)
+
+The following flow includes a conglomeration of other flows which will be explored below in the Pause Menu, Main Menu, In-Game, and Combat Sections. The flow will also be crossreferenced with other titles that were used as inspiration below in the 'Source Studies' Section. 
+
 ## Main Menu 
 The main menu will have be a central navigation hub for the player to interact with, enabling them to tweek their experience to their suiting and set themselves up for an enjoyable experience. The menu will be used for players to load game states, learn how the title works, general game info, and toggle settings. 
 
 
 Here is the general flow diagram for the entire game. This includes the pause menu, main menu, in-game combat, and several others. 
-
-![Entire Flow ](https://user-images.githubusercontent.com/95762889/224398215-507c9f15-853a-46d7-8343-e67b25202ffb.png)
 
 ## Buttons
 The menu will feature the following buttons for the user to navigate: 
