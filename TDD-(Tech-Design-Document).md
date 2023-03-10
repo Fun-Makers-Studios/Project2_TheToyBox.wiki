@@ -63,15 +63,21 @@ if(isAlive)
 ```
 
 #### Functions
-* 
+* Funcitons will be named with PascalCase:
+
+```c++
+CreateEntity()
+GetPosition()
+```
 
 #### Enumerators
-* Enumerators will also be written in PascalCase UpperCase:
+* Enumerators will also be named in PascalCase.
+* Enumerator variables will be namde with UpperCase and SnakeCase.
 
 ```c++
 enum PlayerType {
   SOLDIER = 0;
-  TANK = 1;
+  VEHICLE_TANK = 1;
 };
 ```
 
