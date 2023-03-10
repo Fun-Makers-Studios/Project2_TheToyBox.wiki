@@ -32,8 +32,9 @@ Below is the concept art for the main menu screen, complete with all of the incl
 
 
 ### Flow Diagram Main Menu 
+![menuflow](https://user-images.githubusercontent.com/95762889/224315299-c3903099-10c2-4f93-b6e5-2da9f30c4878.png)
 
-<img src="Wiki/GUIdocs/menuflow.png" alt="menuflow" width="400" height="600">
+
 
 
 ## Pause Menu 
