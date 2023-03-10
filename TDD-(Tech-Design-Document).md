@@ -45,18 +45,25 @@ Storage | 250 MB
 
 * Indentation:
 
+```c++
 if(isAlive)
 {
    //Here do everything needed
 }
+```
 
 #### Variables
 * Usage of understandable and simple words
+
+```c++
  int health; //for single name variables
  int attackRange; //for compound name variables
+```
 
 #### Conditionals
 * Avoid the use of operators
+
+```c++
 if(isAlive)
 {
    
@@ -66,6 +73,7 @@ if(isAlive == true)
 {
 
 }
+```
 
 #### Comments
 * Comments will be simple and understandable.
@@ -76,11 +84,14 @@ if(isAlive == true)
 
 #### White spacing
 * Separate variables that are not from the same data type:
+
+```c++
 int health;
 int attackRange;
 
 bool isAlive;
 bool inCombat;
+```
 
 #### UML
 * The UML will be added once we develop all the modules needed.
