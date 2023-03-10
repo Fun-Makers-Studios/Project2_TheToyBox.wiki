@@ -1,5 +1,24 @@
 # GUI Design Document
 
+### Index
+>**1. [GUI Abstract](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#GUI-Abstract)**
+
+  > > **1.1. [Milestones](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#milestones)**
+
+  > > **1.2. [Sprints](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#sprints)**
+
+> **2. [Gantt Diagram](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#gantt-diagram)**
+
+> **3. [Budget Plan](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#budget-plan)**
+
+> **4. [Risk & Contingency Table](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#risk--contingency-table)**
+
+> **5. [Meetings record](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#meetings-record)**
+
+***
+
+## GUI Abstract 
+
 This document is a showcase of all the UI's functionalities along all the design related decisions made regarding it. Here UI User Flow Diagrams will be used to demonstrate the titles catering to user experience, while also displaying some of the artwork used. The intention is to give the reader an insight into the crucial decisions being made behind the lens of GUI. 
 
 ## User Flow Diagram
