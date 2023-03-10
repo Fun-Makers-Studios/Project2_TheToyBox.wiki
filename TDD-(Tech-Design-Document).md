@@ -108,7 +108,7 @@ Once is found, we try to fix it in the most efficient way following the [Detaile
 
 ## Runbook
 
-For running the video game, first download the latest build released from [Releases page]()
+ 
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan)
