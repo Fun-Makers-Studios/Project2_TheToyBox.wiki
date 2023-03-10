@@ -77,8 +77,7 @@ This is why the In-Game Flow can be split into 2 micro categories, the pause/opt
 
 ## Pause Menu Flow
 
-![Pause Menu (2)](https://user-images.githubusercontent.com/95762889/224394511-7c206f40-963a-4b24-b548-0913d7181f89.png)
-
+![Pause Menu (2)](https://user-images.githubusercontent.com/95762889/224394948-f6ffd9b9-0060-4272-8ccb-cbd2b7b2e8d4.png)
 
 ## Source Studies 
 
