@@ -68,10 +68,12 @@ if(isAlive)
 #### Enumerators
 * Enumerators will also be written in PascalCase UpperCase:
 
+```c++
 enum PlayerType {
   SOLDIER = 0;
   TANK = 1;
 };
+```
 
 #### Conditionals
 * Avoid the use of operators:
