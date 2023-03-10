@@ -8,7 +8,7 @@
 
 > **2. [Gantt Diagram](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#gantt-diagram)**
 
-> **3. [Budget Plan]()**
+> **3. [Budget Plan](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#budget-plan)**
 
 > **4. [Risk & Contingency Table](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#risk--contingency-table)**
 
