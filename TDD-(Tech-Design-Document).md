@@ -66,8 +66,8 @@ if(isAlive)
 * Funcitons will be named with PascalCase:
 
 ```c++
-CreateEntity()
-GetPosition()
+CreateEntity();
+GetPosition();
 ```
 
 #### Enumerators
