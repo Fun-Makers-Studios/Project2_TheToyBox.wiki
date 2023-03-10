@@ -119,6 +119,14 @@ bool inCombat;
 
 
 
+## Performance Budgets
+
+The game will be able to run in 1920x1080 resolution at 60 fps or with Vertical Syncronization activated (frame rate variable depending on screen refresh rate in Hz).
+
+Sprites, textures, particles and images will use .png format.
+
+Sounds Effects will use .wav format and Background Music .ogg format at 44100 Hz.
+
 ## Tests
 
 When adding a new thing into our program we test first if the program works. Then in the case that it does not work, we start debugging around the changes we made in the program, looking for the thing that is causing it.
