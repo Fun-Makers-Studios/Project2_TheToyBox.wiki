@@ -6,7 +6,7 @@
 
 ***
 
-> [The toy box](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#the-toy-box)
+> [The Toy Box](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#the-toy-box)
 
 > [Fun Makers](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#fun-makers)
 >>   [Team Lead](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#team-lead)
@@ -68,6 +68,8 @@
 >>  [Sprints](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#sprints)
 
 > [Gantt Diagram](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#gantt-diagram)
+
+> [Budget Plan](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#budget-plan)
 
 > [Risk & Contingency Table](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#risk--contingency-table)
 
