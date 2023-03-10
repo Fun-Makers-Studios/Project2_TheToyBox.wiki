@@ -37,9 +37,9 @@ Storage | 250 MB
 * Github Desktop
 
 #### External Libraries
-* SDL2
-* Pugi XML
-* Brofiler
+* [SDL2](https://github.com/libsdl-org/SDL/releases/tag/release-2.26.4)
+* [Pugi XML](https://pugixml.org)
+* [Brofiler](https://github.com/bombomby/optick/releases)
 
 #### Assets Creation/Editing
 * Adobe Photoshop 2023 (Art)
