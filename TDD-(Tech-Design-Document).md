@@ -30,6 +30,28 @@ Storage | 250 MB
 
 ## Detailed design
 
+### Software used
+
+#### Code
+* Visual Studio 2019
+* Github Desktop
+
+#### External Libraries
+* SDL2
+* Pugi XML
+* OpTick Profiler
+
+#### Assets Creation/Editing
+* Adobe Photoshop 2023 (Art)
+* Aseprite (Art)
+* Ableton Live (Music and Sound)
+
+#### Profiling
+* OpTick Profiler
+
+#### Map Creation
+* Tiled
+
 ### Code style
 
 #### General Conventions
@@ -117,6 +139,7 @@ bool inCombat;
 
 ## Implementation plan
 
+#### Feature List
 
 
 ## Performance Budgets
