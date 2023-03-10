@@ -36,9 +36,12 @@ Storage | 250 MB
 
 *Code will be written in C++, comments and commits will be written all in English.
 *Use of Get/Set no synonyms
+ 
+```c++
  //Use
  GetAttackRange();
  SetItem();
+```
 
 *Indentation:
 if(isAlive)
