@@ -32,10 +32,10 @@ Storage | 250 MB
 
 ### Code style
 
-####General Conventions
+#### General Conventions
 
-*Code will be written in C++, comments and commits will be written all in English.
-*Use of Get/Set no synonyms
+* Code will be written in C++, comments and commits will be written all in English.
+* Use of Get/Set no synonyms
  
 ```c++
  //Use
@@ -43,19 +43,20 @@ Storage | 250 MB
  SetItem();
 ```
 
-*Indentation:
+* Indentation:
+
 if(isAlive)
 {
    //Here do everything needed
 }
 
 #### Variables
-*Usage of understandable and simple words
+* Usage of understandable and simple words
  int health; //for single name variables
  int attackRange; //for compound name variables
 
 #### Conditionals
-*Avoid the use of operators
+* Avoid the use of operators
 if(isAlive)
 {
    
@@ -67,14 +68,14 @@ if(isAlive == true)
 }
 
 #### Comments
-*Comments will be simple and understandable.
-*Always trying to go directly to the point and give the best explanation possible in a few words.
+* Comments will be simple and understandable.
+* Always trying to go directly to the point and give the best explanation possible in a few words.
 
 #### Temporal variables
-*We will be using i,j,k for the temporal variables inside of loops.
+* We will be using i,j,k for the temporal variables inside of loops.
 
 #### White spacing
-*Separate variables that are not from the same data type:
+* Separate variables that are not from the same data type:
 int health;
 int attackRange;
 
@@ -82,7 +83,7 @@ bool isAlive;
 bool inCombat;
 
 #### UML
-*The UML will be added once we develop all the modules needed.
+* The UML will be added once we develop all the modules needed.
 
 ## Implementation plan
 
