@@ -11,11 +11,11 @@
 
 
 
-> **3. [Budget Plan](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#budget-plan)**
+> **3. [Combat Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Combat-Flow )**
 
-> **4. [Risk & Contingency Table](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#risk--contingency-table)**
+> **4. [Pause Menu Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Pause-Menu-Flow )**
 
-> **5. [Meetings record](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#meetings-record)**
+> **5. [Source Studies](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Source-Studies)**
 
 ***
 
@@ -58,15 +58,20 @@ Below is the concept art for the main menu screen, complete with all of the incl
 ![menuflow](https://user-images.githubusercontent.com/95762889/224315299-c3903099-10c2-4f93-b6e5-2da9f30c4878.png)
 
 
-## In-Game Flow 
+## Combat Flow
 
 When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that pokemon consistently utilizes. Below in the section 'Source Studies' I will explore these games utilized as inspiration and go deeper into the UI thought process. 
 
 This is why the In-Game Flow can be split into 2 micro categories, the pause/options menu, and the combat flow. 
 
-### Pause Menu 
+## Pause Menu Flow
 
-### Combat Menu 
+
+## Source Studies 
+
+### **Pokemon
+
+When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that Pokemon consistently utilizes. Below in the section 'Source Studies' I will explore these games utilized as inspiration and go deeper into the UI thought process.
 
 
 
