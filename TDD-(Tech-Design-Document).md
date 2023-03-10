@@ -39,7 +39,7 @@ Storage | 250 MB
 #### External Libraries
 * SDL2
 * Pugi XML
-* OpTick Profiler
+* Brofiler
 
 #### Assets Creation/Editing
 * Adobe Photoshop 2023 (Art)
@@ -47,7 +47,7 @@ Storage | 250 MB
 * Ableton Live (Music and Sound)
 
 #### Profiling
-* OpTick Profiler
+* [Brofiler](https://www.optickprofiler.com)
 
 #### Map Creation
 * Tiled
