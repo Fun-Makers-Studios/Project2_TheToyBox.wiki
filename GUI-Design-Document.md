@@ -6,6 +6,7 @@
 > **2. [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)**
 
   > > **2.1. [Buttons](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Buttons)**
+
   > > **2.2. [Flow Diagram Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Flow-Diagram-Main-Menu )**
 
 
