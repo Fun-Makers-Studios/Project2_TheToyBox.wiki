@@ -52,6 +52,12 @@ Storage | 250 MB
 #### Map Creation
 * [Tiled](https://www.mapeditor.org/download.html)
 
+### Files and Directories
+* Directories will be written in TitleCase.
+* Files names in snake_case.
+* Without special characters or spaces.
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
 ### Code style
 
 #### General Conventions
@@ -140,23 +146,35 @@ bool inCombat;
 ## Implementation plan
 
 #### Feature List
+*Inventory system: Will have the items collected by the player, for him to use through the game or in combats. Example: health potions, coins, weapons.
 
+*Turn-based combat system: A system where there will be many characters in the field and each one will take their turn to make an action, such as using an ability or consumable. When all the characters have had their turn, it completes a combat turn.
+
+*Path-finding: A system that will calculate a path between two points in a grid, useful for the enemy's movement AI.
+
+*Dialogues system: A system of dialogue to make the game more interactive, also letting the player give certain answers. This could lead the player to receive one item or another.
+
+*Animations: Sprite animations to make the game more interesting and appealing.
+
+*Enemy AI: Artificial intelligence for the enemies so it’s a little bit more difficult for the player to win.
+
+*GUI System: The game user interface that will have buttons, images, sliders, check-boxes, etc.
+
+*HUD: The game head-up display shows the current game status, such as coins gathered, current level, mini-map, etc.
+
+*Collision system: All the collision calculations between the entities, so the player can collide with the terrain, enemies, or objects.
+
+*Audio system: All the music and sound effects that will be executed in the game.
 
 ## Performance Budgets
 
-* The game will be able to run in 1920x1080 resolution at 60 fps or with Vertical Syncronization activated (frame rate variable depending on screen refresh rate in Hz).
+* The game will be able to run in 1280x720 resolution at 60 fps or with Vertical Syncronization activated (frame rate variable depending on screen refresh rate in Hz). Moreover Fullscreen mode, as well as Windowed mode, must be supported.
 
 * Sprites, textures, particles and images will use .png format.
 
 * Sounds Effects will use .wav format and Background Music .ogg format at 44100 Hz.
 
 * Data files will use .xml format.
-
-## Tests
-
-When adding a new thing into our program we test first if the program works. Then in the case that it does not work, we start debugging around the changes we made in the program, looking for the thing that is causing it.
-
-Once is found, we try to fix it in the most efficient way following the [Detailed design](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#detailed-design) section and the [Runbook section](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#runbook) from this page.
 
 
 ***
