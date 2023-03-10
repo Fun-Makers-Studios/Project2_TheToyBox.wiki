@@ -35,9 +35,17 @@ Below is the concept art for the main menu screen, complete with all of the incl
 ![menuflow](https://user-images.githubusercontent.com/95762889/224315299-c3903099-10c2-4f93-b6e5-2da9f30c4878.png)
 
 
+## In-Game Flow 
+
+When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that pokemon consistently utilizes. Below in the section 'Source Studies' I will explore these games utilized as inspiration and go deeper into the UI thought process. 
+
+This is why the In-Game Flow can be split into 2 micro categories, the pause/options menu, and the combat flow. 
+
+### Pause Menu 
+
+### Combat Menu 
 
 
-## Pause Menu 
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan)  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible)
