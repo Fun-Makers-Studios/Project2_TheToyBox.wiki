@@ -56,6 +56,7 @@ Storage | 250 MB
 * Directories will be written in TitleCase.
 * Files names in snake_case.
 * Without special characters or spaces.
+
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 
 ### Code style
