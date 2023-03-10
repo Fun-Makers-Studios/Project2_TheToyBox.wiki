@@ -94,7 +94,7 @@ bool inCombat;
 ```
 
 #### UML
-* The UML will be added once we develop all the modules needed.
+* The UML will be added and updated once we start developing all the modules needed.
 
 ## Implementation plan
 
