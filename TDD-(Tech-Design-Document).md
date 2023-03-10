@@ -1,5 +1,3 @@
-# TDD (Tech Design Document)
-
 In this document all the technical specifications related with the project will be laid out. This project will be developed in C++.
 
 ## Purpose
