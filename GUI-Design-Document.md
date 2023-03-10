@@ -10,9 +10,11 @@ The main menu will have be a central navigation hub for the player to interact w
 The menu will feature the following buttons for the user to navigate: 
 
 1. **Play** 
+-
 player will be able to choose between load game file or new game file in the subsequent menu that will be displayed. 
 
-2. *Settings* 
+2. **Settings** 
+-
 player will enter options menu, with the ability to toggle several settings to fit their experience to their liking, including frame rate, sound, and control mapping. 
 
 
