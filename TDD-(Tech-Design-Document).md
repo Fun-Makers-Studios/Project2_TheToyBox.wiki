@@ -80,7 +80,7 @@ if(isAlive == true)
 * Always trying to go directly to the point and give the best explanation possible in a few words.
 
 #### Temporal variables
-* We will be using i,j,k for the temporal variables inside of loops.
+* We will be using i, j, k for the temporal variables inside of loops.
 
 #### White spacing
 * Separate variables that are not from the same data type:
