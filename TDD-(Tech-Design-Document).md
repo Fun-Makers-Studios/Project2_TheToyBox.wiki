@@ -12,6 +12,8 @@ This is a project asked to be made by the UPC for Project 2 subject.
 
 ## Requirements
 
+By now this is just a guess, it will be updated during the development.
+
 <html>
 <body>
 <!--StartFragment-->
@@ -106,9 +108,6 @@ When adding a new thing into our program we test first if the program works. The
 
 Once is found, we try to fix it in the most efficient way following the [Detailed design](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#detailed-design) section and the [Runbook section](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#runbook) from this page.
 
-## Runbook
-
- 
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan)
