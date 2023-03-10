@@ -33,7 +33,7 @@ Below is the concept art for the main menu screen, complete with all of the incl
 
 ### Flow Diagram Main Menu 
 
-<img src="docs/GUIdocs/flowmenu.png" alt="Plot" width="400" height="600">
+<img src="docs/Wiki/GUIdocs/menuflow.png" alt="Plot" width="400" height="600">
 
 
 ## Pause Menu 
