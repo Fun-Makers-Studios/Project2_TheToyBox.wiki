@@ -1,18 +1,20 @@
 # Production Plan
 ### Index
-**`1. General Work Calendar`**
+>**1. [General Work Calendar](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#general-work-calendar)**
 
-   **`  1.1. Milestones`**
+  > > **1.1. [Milestones](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#milestones)**
 
-   **`  1.2. Sprints`**
+  > > **1.2. [Sprints](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#sprints)**
 
-**`2. Gantt Diagram`**
+> **2. [Gantt Diagram](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#gantt-diagram)**
 
-**`3. Risk & Contingency Table`**
+> **3. [Budget Plan]()**
 
-**`4. Meetings record`**
+> **4. [Risk & Contingency Table](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#risk--contingency-table)**
 
+> **5. [Meetings record](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#meetings-record)**
 
+***
 
 ## General Work Calendar
 
@@ -38,6 +40,8 @@ Sprints are organized over one week period of time. Each of them starts on Monda
 
 > Check [sprints table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
+***
+
 ## Gantt Diagram
 
 Once a new task has to be done, we prepared a Gantt Diagram to know the start date, the estimated finish date, the team member(s) in charge of, and its status.
@@ -48,6 +52,14 @@ Once a new task has to be done, we prepared a Gantt Diagram to know the start da
 
 > Check [Gantt diagram](https://docs.google.com/spreadsheets/d/1ngF5qFP-6eArYrPfQ4tuua5FkfElzZRwzO3MflL8Xmw/edit?usp=sharing) for further updates.
 
+***
+
+## Budget Plan
+
+
+
+***
+
 ## Risk & Contingency Table
 
 In order to try to have the less possible amount of incidents during the development of _The Toy Box_, a risk and contingency table was done. Willing to optimize our working time we have also thought of possible solutions to those possible problems, in that case, if that happens, we would already know what to do.
@@ -55,6 +67,8 @@ In order to try to have the less possible amount of incidents during the develop
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Risks_And_Contingencies_Table.png?raw=true)
 
 `Risk & Contingency Table`
+
+***
 
 ## Meetings record
 
