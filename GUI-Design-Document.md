@@ -3,11 +3,13 @@
 ### Index
 >**1. [GUI Abstract](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#GUI-Abstract)**
 
-  > > **1.1. [Milestones](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#milestones)**
+> **2. [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)**
 
-  > > **1.2. [Sprints](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#sprints)**
+  > > **2.1. [Flow Diagram Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Flow-Diagram-Main-Menu )**
 
-> **2. [Gantt Diagram](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#gantt-diagram)**
+  > > **2.2. [Sprints](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#sprints)**
+
+
 
 > **3. [Budget Plan](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan#budget-plan)**
 
@@ -26,6 +28,8 @@ This document is a showcase of all the UI's functionalities along all the design
 ## Main Menu 
 The main menu will have be a central navigation hub for the player to interact with, enabling them to tweek their experience to their suiting and set themselves up for an enjoyable experience. The menu will be used for players to load game states, learn how the title works, general game info, and toggle settings. 
 
+
+## Buttons
 The menu will feature the following buttons for the user to navigate: 
 
 1. **Play** 
