@@ -53,7 +53,7 @@ if(isAlive)
 ```
 
 #### Variables
-* Usage of understandable and simple words
+* Usage of understandable and simple words:
 
 ```c++
  int health; //for single name variables
@@ -61,7 +61,7 @@ if(isAlive)
 ```
 
 #### Conditionals
-* Avoid the use of operators
+* Avoid the use of operators:
 
 ```c++
 if(isAlive)
