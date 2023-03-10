@@ -73,7 +73,12 @@ This is why the In-Game Flow can be split into 2 micro categories, the pause/opt
 
 When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that Pokemon consistently utilizes. With this Pokemon has inspired several UI elements, and I wish to highlight a few. 
 
+
 **Pause Menu**
+Pokemon has a well implemented pause menu format within their titles, with all of the required game elements located within only a few clicks. In addition to being easy to navigate and efficient, the Pokemon UI is also minimalist, offering a clean user experience where they can still see the main game screen. 
+
+![poekmon](https://user-images.githubusercontent.com/95762889/224323166-0ed7efd3-c65a-4ada-b9d5-8ba2db776f4a.png)
+
 
 
 
