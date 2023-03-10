@@ -70,6 +70,10 @@ Then we have other costs such as the [co-working space](https://www.aureacoworki
 
 `Co-Working office costs`
 
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Material_Costs.png?raw=true)
+
+`Material & Licenses costs`
+
 ***
 
 ## Risk & Contingency Table
