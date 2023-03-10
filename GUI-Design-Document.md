@@ -58,7 +58,7 @@ Below is the concept art for the main menu screen, complete with all of the incl
 ![menuflow](https://user-images.githubusercontent.com/95762889/224315299-c3903099-10c2-4f93-b6e5-2da9f30c4878.png)
 
 
-##In-Game Flow
+## In-Game Flow
 
 The intention for the in-game flow is to provide the user with an easy to view display of their team, health, objectives, enemies, the map and more, all while maintaining a principle focus on the main character located in the center. Users should be able to multitask between checking level objectives, all while moving around the map. 
 
