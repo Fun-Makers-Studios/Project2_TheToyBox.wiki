@@ -80,6 +80,12 @@ Then we would also have some other costs related to marketing, game distribution
 
 `Other costs`
 
+And last but not least, we would have to pay to register our video game (software) onto the Spanish Intellectual Property Registry, which has the following prices (**14,97€** in our case):
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Registration_Taxes.png?raw=true)
+
+All in all, taking everything into account, the final budget for the development process of _The Toy Box_ video game would be of **38.060,97€**.
+
 ***
 
 ## Risk & Contingency Table
