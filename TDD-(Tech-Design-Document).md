@@ -33,8 +33,8 @@ Storage | 250 MB
 ### Software used
 
 #### Code
-* Visual Studio 2019
-* Github Desktop
+* [Visual Studio 2019](https://visualstudio.microsoft.com/es/vs/older-downloads/)
+* [Github Desktop](https://desktop.github.com)
 
 #### External Libraries
 * [SDL2](https://github.com/libsdl-org/SDL/releases/tag/release-2.26.4)
@@ -42,15 +42,15 @@ Storage | 250 MB
 * [Brofiler](https://github.com/bombomby/optick/releases)
 
 #### Assets Creation/Editing
-* Adobe Photoshop 2023 (Art)
-* Aseprite (Art)
-* Ableton Live (Music and Sound)
+* [Adobe Photoshop 2023](https://www.adobe.com/es/products/photoshop.html) (Art)
+* [Aseprite](https://www.aseprite.org/download/) (Art)
+* [Ableton Live](https://www.ableton.com/en/trial/) (Music and Sound)
 
 #### Profiling
 * [Brofiler](https://www.optickprofiler.com)
 
 #### Map Creation
-* Tiled
+* [Tiled](https://www.mapeditor.org/download.html)
 
 ### Code style
 
