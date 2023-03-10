@@ -77,13 +77,13 @@ When the player is in-game they should have all required functionality just a fe
 **Pause Menu**
 Pokemon has a well implemented pause menu format within their titles, with all of the required game elements located within only a few clicks. In addition to being easy to navigate and efficient, the Pokemon UI is also minimalist, offering a clean user experience where they can still see the main game screen. 
 
-From New Titles:
+**From New Titles:**
 
 
 ![NewMenu](https://user-images.githubusercontent.com/95762889/224323763-21b46f5f-d595-4ee4-8d10-b7c43e48fa27.png)
 
 
-To Old Titles:
+**To Old Titles:**
 
 
 ![rc3KeV7](https://user-images.githubusercontent.com/95762889/224323813-c8fa2bc5-4197-4dd0-8ce5-e86c0605a0da.png)
