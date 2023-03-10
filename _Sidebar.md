@@ -81,13 +81,15 @@
 
 ***
 
-> []()
+> [GUI Abstract](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#GUI-Abstract)
 
->>  []()
+> [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)
 
-> []()
+> [Combat Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Combat-Flow )
 
-> []()
+> [Pause Menu Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Pause-Menu-Flow )
+
+> [Source Studies](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Source-Studies)
 
 ***
 
