@@ -65,8 +65,7 @@ The intention for the in-game flow is to provide the user with an easy to view d
 
 Here is a concept created to exemplify this and what it may look like. This concept was assembled using Figma software, to add all elements of the game onto one sample display: 
 
-![The ToyBox Concept Art In-Game](https://user-images.githubusercontent.com/95762889/224370513-7d9396f5-a2f6-48de-ab2d-3d25b00dbab2.png)
-
+![The ToyBox Concept Art In-Game](https://user-images.githubusercontent.com/95762889/224395906-fb5599a2-b76a-463a-bcd5-1f3d0a49eb15.png)
 
 
 ## Combat Flow
