@@ -58,6 +58,16 @@ Below is the concept art for the main menu screen, complete with all of the incl
 ![menuflow](https://user-images.githubusercontent.com/95762889/224315299-c3903099-10c2-4f93-b6e5-2da9f30c4878.png)
 
 
+##In-Game Flow
+
+The intention for the in-game flow is to provide the user with an easy to view display of their team, health, objectives, enemies, the map and more, all while maintaining a principle focus on the main character located in the center. Users should be able to multitask between checking level objectives, all while moving around the map. 
+
+Here is a concept created to exemplify this and what it may look like. This concept was assembled using Figma software, to add all elements of the game onto one sample display: 
+
+![The ToyBox Concept Art In-Game](https://user-images.githubusercontent.com/95762889/224370513-7d9396f5-a2f6-48de-ab2d-3d25b00dbab2.png)
+
+
+
 ## Combat Flow
 
 When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that pokemon consistently utilizes. Below in the section 'Source Studies' I will explore these games utilized as inspiration and go deeper into the UI thought process. 
