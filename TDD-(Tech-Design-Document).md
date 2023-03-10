@@ -2,7 +2,7 @@ In this document all the technical specifications related with the project will 
 
 ## Purpose
 
-The main purpose of our video game is to entertain people and for us, to learn.
+The main purpose of our video game is to entertain people and for us, the developers tetas, to learn.
 
 ## Background
 
