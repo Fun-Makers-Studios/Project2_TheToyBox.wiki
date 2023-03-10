@@ -53,6 +53,7 @@ The menu will feature the following buttons for the user to navigate:
 
 Below is the concept art for the main menu screen, complete with all of the included buttons and their functionalities considered. 
 
+![Menu](https://user-images.githubusercontent.com/95762889/224379574-3b9822e0-9cb1-4af4-991c-e81b4f1e9e95.png)
 
 ### Flow Diagram Main Menu 
 ![menuflow](https://user-images.githubusercontent.com/95762889/224315299-c3903099-10c2-4f93-b6e5-2da9f30c4878.png)
