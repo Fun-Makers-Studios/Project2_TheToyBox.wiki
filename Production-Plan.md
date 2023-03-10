@@ -74,6 +74,12 @@ Then we have other costs such as the [co-working space](https://www.aureacoworki
 
 `Material & Licenses costs`
 
+Then we would also have some other costs related to marketing, game distribution, stakeholder meetings, etc.
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Other_Costs.png?raw=true)
+
+`Other costs`
+
 ***
 
 ## Risk & Contingency Table
