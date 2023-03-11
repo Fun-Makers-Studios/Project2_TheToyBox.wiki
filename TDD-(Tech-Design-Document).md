@@ -57,7 +57,7 @@ Storage | 500 MB
 * Files names in snake_case.
 * Without special characters or spaces.
 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+![alt text](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/TDD/files_directories_example.png "Files and Directories Example")
 
 ### Code style
 
