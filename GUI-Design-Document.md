@@ -118,6 +118,8 @@ Pokemon has mastered the art of a right side options menu, that provides the use
 
 Breath of the wild has a well implemented inventory ui, that allows the user to see their character, items, and several other status effect events all at once. Additionally the UI is clean, and doesn't try to cram in too much information, overstimulating the user. The inventory is clearly laid out, and when certain items are activated, you can see a clear effect on the hovered character. 
 
+![the-legend-of-zelda-breath-of-the-wild-armor-500x281](https://user-images.githubusercontent.com/95762889/224479305-481462cd-97a8-4ad5-8e11-1544afdf894a.jpg)
+
 For our title we will seek to replicate this, and although it is not pictured above in the pause menu section, we will try to use this clean grid layout, where items have a visible effect on the player model on hover. 
 
 
