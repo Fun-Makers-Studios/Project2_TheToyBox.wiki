@@ -6,7 +6,7 @@ The main purpose of our video game is to entertain people and for us, the develo
 
 ## Background
 
-This is a project asked to be made by the UPC for Project 2 subject. 
+This is a project asked to be made by the UPC for Project 2 subject. Our team was asked to make a 2D RPG game with turn-based combat system during a period time of a semester.
 
 ## Requirements
 
