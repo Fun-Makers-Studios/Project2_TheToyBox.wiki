@@ -36,12 +36,12 @@ Storage | 500 MB
 * [Visual Studio 2019](https://visualstudio.microsoft.com/es/vs/older-downloads/)
 * [Github Desktop](https://desktop.github.com)
 
-#### External Libraries
+#### External libraries
 * [SDL2](https://github.com/libsdl-org/SDL/releases/tag/release-2.26.4)
 * [Pugi XML](https://pugixml.org)
 * [Brofiler](https://github.com/bombomby/optick/releases)
 
-#### Assets Creation/Editing
+#### Assets creation/editing
 * [Adobe Photoshop 2023](https://www.adobe.com/es/products/photoshop.html) (Art)
 * [Aseprite](https://www.aseprite.org/download/) (Art)
 * [Ableton Live](https://www.ableton.com/en/trial/) (Music and Sound)
@@ -52,7 +52,7 @@ Storage | 500 MB
 #### Map Creation
 * [Tiled](https://www.mapeditor.org/download.html)
 
-### Files and Directories
+### Files and directories
 * Directories will be written in TitleCase.
 * Files names in snake_case.
 * Without special characters or spaces.
@@ -61,7 +61,7 @@ Storage | 500 MB
 
 ### Code style
 
-#### General Conventions
+#### General conventions
 
 * Code will be written in C++, comments and commits will be written all in English.
 * Use of Get/Set no synonyms
@@ -141,8 +141,32 @@ bool isAlive;
 bool inCombat;
 ```
 
+#### XML conventions
+
+* The structure example shown down below must be followed:
+
+```xml
+<config>
+	<window>
+		<resolution width="1280" height="720" scale="1"/>
+		<fullscreen value="true"/>
+		<borderless value="false"/>
+		<resizable value="false"/>
+		<fullscreen_window value="false"/>
+	</window>
+</config>
+```
+
 #### UML
 * The UML will be added and updated once we start developing all the modules needed.
+
+### Branching policy
+
+There will be three branches:
+
+* Release: Where the releases versions with big updates will be uploaded.
+* Development: Where the features will be updating continuously, making sure it works well before pushing it into the release branch.
+* Bugs: Where bugs and errors will be fixed and 
 
 ## Implementation plan
 
@@ -187,7 +211,7 @@ All the collision calculations between the entities, so the player can collide w
 #### Audio system
 All the music and sound effects that will be executed in the game to grant a more immersive experience.
 
-## Performance Budgets
+## Performance budgets
 
 * The game will be able to run in 1280x720 resolution at 60 fps or with Vertical Syncronization activated (frame rate variable depending on screen refresh rate in Hz). Moreover Fullscreen mode, as well as Windowed mode, must be supported.
 
@@ -197,7 +221,9 @@ All the music and sound effects that will be executed in the game to grant a mor
 
 * Data files will use .xml format.
 
-## Build Delivery Method
+Performance will be tested by doing benchmarks using Brofiler library to check in each milestone the performance impact that our game has and if it accomplish our investor's requirements.
+
+## Build delivery method
 
 The build will be delivered following our investor's given method as shown in the image below.
 
