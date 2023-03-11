@@ -201,6 +201,8 @@ There will be three branches:
 * Development: Where the features will be updating continuously, making sure it works well before pushing it into the master branch.
 * Bugs: Where bugs and errors will be fixed and then pushed to the development branch.
 
+![alt text](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/TDD/branching_policy.png)
+
 ## Implementation plan
 
 ### Feature List
