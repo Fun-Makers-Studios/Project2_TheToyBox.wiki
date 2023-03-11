@@ -96,8 +96,6 @@ When the player is in-game they should have all required functionality just a fe
 Pokemon has a well implemented pause menu format within their titles, with all of the required game elements located within only a few clicks. In addition to being easy to navigate and efficient, the Pokemon UI is also minimalist, offering a clean user experience where they can still see the main game screen. 
 
 
-
-
 **From New Titles:**
 
 
@@ -110,7 +108,17 @@ Pokemon has a well implemented pause menu format within their titles, with all o
 ![rc3KeV7](https://user-images.githubusercontent.com/95762889/224323813-c8fa2bc5-4197-4dd0-8ce5-e86c0605a0da.png)
 
 
-Pokemon has mastered the art of a right side options menu, that provides the user with instant access to their RPG characters, items, save, and exit. It is this that will be attempted to be replicated within this game title. 
+Pokemon has mastered the art of a right side options menu, that provides the user with instant access to their RPG characters, items, save, and exit. It is this that will be attempted to be replicated within this game title. However, the game wishes to expand on this concept, adding an additional filling pup up based on the right side pop-ups hovered concept. 
+
+
+### What Breath of the Wild Does Right
+
+** Item Inventory 
+
+Breath of the wild has a well implemented inventory ui, that allows the user to see their character, items, and several other status effect events all at once. Additionally the UI is clean, and doesn't try to cram in too much information, overstimulating the user. The inventory is clearly laid out, and when certain items are activated, you can see a clear effect on the hovered character. 
+
+For our title we will seek to replicate this, and although it is not pictured above in the pause menu section, we will try to use this clean grid layout, where items have a visible effect on the player model on hover. 
+
 
 
 
