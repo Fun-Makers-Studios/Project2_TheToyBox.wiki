@@ -197,6 +197,7 @@ All the music and sound effects that will be executed in the game to grant a mor
 
 * Data files will use .xml format.
 
+## Build Delivery Method
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan)
