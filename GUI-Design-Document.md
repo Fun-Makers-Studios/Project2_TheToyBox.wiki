@@ -77,11 +77,12 @@ The in-game flow would look the following diagram. This illustrates the pop-up m
 
 ## Combat Flow
 
-When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that pokemon consistently utilizes. Below in the section 'Source Studies' I will explore these games utilized as inspiration and go deeper into the UI thought process. 
-
-This is why the In-Game Flow can be split into 2 micro categories, the pause/options menu, and the combat flow. 
 
 ## Pause Menu Flow
+
+When the player is in-game they should have all required functionality just a few button presses away. Having to labor through several layers of screens just to find the information you desire is painstaking and cumbersome. With this title we hope to combat this issue by replicating to a certain extent the menu state that Pokemon consistently utilizes. Below in the section 'Source Studies' I will explore these games utilized as inspiration and go deeper into the UI thought process. 
+
+The idea behind the pause menu UI is for the user to have a right side drop down menu which activates upon pause. However, for each hovered subject an additional left side window will activate, displaying the advanced info for the subject. Below is an example of when the user hovers the team section of the pause drop down menu. 
 
 ![Pause Menu (2)](https://user-images.githubusercontent.com/95762889/224394948-f6ffd9b9-0060-4272-8ccb-cbd2b7b2e8d4.png)
 
