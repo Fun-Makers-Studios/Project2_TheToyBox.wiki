@@ -199,5 +199,9 @@ All the music and sound effects that will be executed in the game to grant a mor
 
 ## Build Delivery Method
 
+The build will be delivered following our investor's given method as shown in the image below.
+
+![alt text](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/TDD/build_release.png)
+
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Production-Plan)
