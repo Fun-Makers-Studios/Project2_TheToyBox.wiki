@@ -99,12 +99,45 @@ GetPosition();
 
 #### Enumerators
 * Enumerators will also be named in PascalCase.
-* Enumerator variables will be namde with UpperCase and SnakeCase.
+* Enumerator variables will be named with UpperCase and SnakeCase.
 
 ```c++
 enum PlayerType {
   SOLDIER = 0;
   VEHICLE_TANK = 1;
+};
+```
+
+#### Classes & Structs
+* All class elements will be organized following the below example:
+
+```c++
+class Entity
+{
+public:
+	constructor/destructor
+	public app functions (order updates)
+	public utility functions (Jump(), LoadMap()...)
+private:
+	private functions
+
+public:
+	public variables (order by types, then alphabetically)
+private:
+	private variables (order by type, then alphabetically)
+};
+```
+
+* All struct elements will be organized following the below example:
+
+```c++
+struct Example
+{
+	variables
+	
+	functions
+	
+	constructor/destructor
 };
 ```
 
