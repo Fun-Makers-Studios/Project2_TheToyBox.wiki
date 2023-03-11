@@ -114,7 +114,7 @@ Pokemon has mastered the art of a right side options menu, that provides the use
 
 ### What Breath of the Wild Does Right
 
-** Item Inventory 
+**Item Inventory** 
 
 Breath of the wild has a well implemented inventory ui, that allows the user to see their character, items, and several other status effect events all at once. Additionally the UI is clean, and doesn't try to cram in too much information, overstimulating the user. The inventory is clearly laid out, and when certain items are activated, you can see a clear effect on the hovered character. 
 
