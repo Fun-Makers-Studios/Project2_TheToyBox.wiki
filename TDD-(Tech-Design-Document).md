@@ -18,10 +18,10 @@ By now this is just a guess, it will be updated during the development.
 
 Hardware | Minimum Requirements
 -- | --
-Operating System | Windows XP/Vista/7
-Processor | 1.2GHz processor
+Operating System | Windows 7/8/10
+Processor | 1.2 GHz processor
 RAM | 512 MB
-Graphics Card | DirectX 8-compatible graphics card with at least 32MB of video memory
+Graphics Card | DirectX 8 - integrated compatible graphics card with at least 32MB of video memory
 Storage | 500 MB
 
 <!--EndFragment-->
