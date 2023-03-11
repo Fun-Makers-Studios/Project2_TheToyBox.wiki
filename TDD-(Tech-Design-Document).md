@@ -22,7 +22,7 @@ Operating System | Windows XP/Vista/7
 Processor | 1.2GHz processor
 RAM | 512 MB
 Graphics Card | DirectX 8-compatible graphics card with at least 32MB of video memory
-Storage | 250 MB
+Storage | 500 MB
 
 <!--EndFragment-->
 </body>
