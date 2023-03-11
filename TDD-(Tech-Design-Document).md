@@ -166,7 +166,7 @@ There will be three branches:
 
 * Release: Where the releases versions with big updates will be uploaded.
 * Development: Where the features will be updating continuously, making sure it works well before pushing it into the release branch.
-* Bugs: Where bugs and errors will be fixed and 
+* Bugs: Where bugs and errors will be fixed and then pushed to the development branch.
 
 ## Implementation plan
 
