@@ -146,26 +146,46 @@ bool inCombat;
 
 ## Implementation plan
 
-#### Feature List
-*Inventory system: The player has to be able to pick up items, for him to use through the game or in combats. Example: health potions, coins, weapons, armor, etc.
+### Feature List
+#### Inventory system 
+The player has to be able to pick up items, for him to use through the game or in combats. Example: health potions, coins, weapons, armor, etc.
 
-*Turn-based combat system: A combat system where there will be some characters in the field and each one will take their turn to make an action, such as using an ability or consumable. When all the characters have had their turn, it completes a combat turn.
 
-*Path-finding: A system that will calculate a path between two points in a grid based map, useful for the enemy's movement AI.
+#### Turn-based combat system
+A combat system where there will be some characters in the field and each one will take their turn to make an action, such as using an ability or 
+consumable. When all the characters have had their turn, it completes a combat turn.
 
-*Dialogue system: A system to make the game more interactive, also letting the player give certain answers. This could lead the player to know more about the story, lore, or to receive items and consumables.
 
-*Animations: Sprite animations to make the game more interesting and appealing.
+#### Path-finding
+A system that will calculate a path between two points in a grid based map, useful for the enemy's movement AI.
 
-*Enemy AI: Artificial intelligence for the enemies so it’s a little bit more difficult for the player to win and a changing experience every time a combat is played.
 
-*GUI System: The game user interface that will have buttons, images, sliders, check-boxes, etc.
+#### Dialogue system
+A system to make the game more interactive, also letting the player give certain answers. This could lead the player to know more about the story, lore, or to receive items and consumables.
 
-*HUD: The game head-up display shows the current game status, such as coins gathered, current level, mini-map, etc.
 
-*Collision system: All the collision calculations between the entities, so the player can collide with the terrain, enemies, or objects.
+#### Animations
+Sprite animations to make the game more interesting and appealing.
 
-*Audio system: All the music and sound effects that will be executed in the game to grant a more immersive experience.
+
+#### Enemy AI
+Artificial intelligence for the enemies so it’s a little bit more difficult for the player to win and a changing experience every time a combat is played.
+
+
+#### GUI System
+The game user interface that will have buttons, images, sliders, check-boxes, etc.
+
+
+#### HUD
+The game head-up display shows the current game status, such as coins gathered, current level, mini-map, etc.
+
+
+#### Collision system
+All the collision calculations between the entities, so the player can collide with the terrain, enemies, or objects.
+
+
+#### Audio system
+All the music and sound effects that will be executed in the game to grant a more immersive experience.
 
 ## Performance Budgets
 
