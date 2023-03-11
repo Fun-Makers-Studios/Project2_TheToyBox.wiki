@@ -20,7 +20,7 @@ Hardware | Minimum Requirements
 -- | --
 Operating System | Windows 7/8/10
 Processor | 1.2 GHz processor
-RAM | 512 MB
+RAM | 256 MB
 Graphics Card | DirectX 8 - integrated compatible graphics card with at least 32MB of video memory
 Storage | 500 MB
 
