@@ -81,6 +81,14 @@ if(isAlive)
 }
 ```
 
+* Includes order:
+
+```c++
+#include "Module.h" //1. Engine files
+#include "Optick/include/optick.h" //2. Third party files
+#include <iostream> //3. Std files
+```
+
 #### Variables
 * Usage of understandable and simple words:
 
