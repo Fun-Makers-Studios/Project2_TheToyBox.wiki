@@ -58,19 +58,19 @@ https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-applicat
 
 ## Milestone delivery protocol
 
-Deadlines: To make sure deadlines are met, enough time should should be alocated for testing, bug fixing, and any other necessary changes before delivery.
-- Sprint
-- Deliveries
+**Deadlines:** To make sure deadlines are met, enough time should should be alocated for testing, bug fixing, and any other necessary changes before delivery.
+* Sprint
+* Deliveries
 
-Checklist: Requirements that must be met before the milestone can be considered complete. This may include specific features that must be implemented, art assets that must be completed, and other quality assurance requirements.
+**Checklist:** Requirements that must be met before the milestone can be considered complete. This may include specific features that must be implemented, art assets that must be completed, and other quality assurance requirements.
 
-Conducting QA testing: The QA team should conduct thorough testing of the milestone to identify any issues or bugs that need to be addressed. The testing should be conducted according to the QA plan, which outlines the testing methodology and criteria for acceptance.
+**Conducting QA testing:** The QA team should conduct thorough testing of the milestone to identify any issues or bugs that need to be addressed. The testing should be conducted according to the QA plan, which outlines the testing methodology and criteria for acceptance.
 
-Reporting issues: The QA team should report any issues or bugs that are identified during testing to the development team, along with detailed information on how to reproduce the issue and the expected outcome.
+**Reporting issues:** The QA team should report any issues or bugs that are identified during testing to the development team, along with detailed information on how to reproduce the issue and the expected outcome.
 
-Resolving issues: The development team should work to resolve any issues or bugs that are identified, prioritizing those that are critical to the game's functionality or usability.
+**Resolving issues:** The development team should work to resolve any issues or bugs that are identified, prioritizing those that are critical to the game's functionality or usability.
 
-Review and acceptance: Once all of the requirements have been met and all issues have been resolved, the milestone should be reviewed by all stakeholders involved in the project. If the milestone meets all of the requirements and is considered acceptable, it can be delivered to the next stage of development.
+**Review and acceptance:** Once all of the requirements have been met and all issues have been resolved, the milestone should be reviewed by all stakeholders involved in the project. If the milestone meets all of the requirements and is considered acceptable, it can be delivered to the next stage of development.
 
 
 
@@ -78,7 +78,7 @@ Review and acceptance: Once all of the requirements have been met and all issues
 
 The QA team should identify and report any bugs found in the game that impact its functionality, usability, or performance, providing detailed information on how to reproduce the issue and the expected outcome.
 
-Github Issues
+### Github Issues
 
 
 
