@@ -6,6 +6,10 @@ The art style we will be going for is cartoony pixel art. Characters will have w
 
 ## Character Art
 
+### Main character: Zero
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/zero.png)
+
 
 
 ***
