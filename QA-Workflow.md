@@ -90,34 +90,15 @@ The QA team should identify and report any bugs found in the game that impact it
 
 ### Github Issues
 During release tests, any issues will be reported on GitHub Issues. A template must be followed to keep it simple and understandable.
-![](link1)
-
-On GitHub.com, navigate to the main page of the repository.
-
-Under your repository name, click  Issues.
-
-Issues tab
-
-Click New issue.
-New Issues button
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/QA/Template.png)
 
 In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click Open a blank issue.
-
-blank issue
 
 Filling in information
 Give your issue a descriptive title. The title should convey at a glance what the issue is about.
 
 Add a description that explains the purpose of the issue, including any details that might help resolve the issue. For example, if this is a bug report, describe the steps to reproduce the bug, the expected result, and the actual result.
 
-You can use markdown to add formatting, links, emojis, and more. For more information, see "[Writing on GitHub](https://docs.github.com/en/get-started/writing-on-github)."
-
-issue title and body
-
-Adding a task list
-It can be helpful to break large issues into smaller tasks, or to track multiple related issues in a single larger issue. Add a task list to your issue by prefacing list items with [ ]. Reference existing issues by issue number or URL. You can use plain text to track tasks that don't have a corresponding issue and convert them to issues later. For more information, see "[About task lists](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists)."
-
-issue with task list
 
 Adding labels
 Add a label to categorize your issue. For example, you might use a bug label and a good first issue label to indicate that an issue is a bug that a first-time contributor could pick up. Users can filter issues by label to find all issues that have a specific label.
