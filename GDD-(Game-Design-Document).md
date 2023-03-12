@@ -41,6 +41,7 @@ Introduction level
 
 **Reference to BGM and SFX:** -
 
+
 ### The town
 ![town](https://user-images.githubusercontent.com/99959289/224575576-ef85af4b-8eb6-41a4-bff7-899ca7c7c75b.jpg)
 
@@ -67,6 +68,7 @@ Going back to the line after this, Imp will find Zero and Sophie and bring them 
 
 **Reference to BGM and SFX:** -
 
+
 ### Circus (floor 1)
 
 World 1, level 1. After entering the circus.
@@ -88,6 +90,7 @@ Objectives: Hide until the end of the show. Open the door using the number pad. 
 **Music and SFX:** -
 
 **Reference to BGM and SFX:** -
+
 
 ### Circus (floor 2)
 ![floor2](https://user-images.githubusercontent.com/99959289/224575502-e2cdc0a8-9bd0-44e7-9c80-d222d49c6550.jpg)
@@ -119,6 +122,7 @@ The player pushes the box and there is a ladder to the next zone.
 
 **Reference to BGM y SFX:** -
 
+
 ### Circus (floor 3)
 ![floor3](https://user-images.githubusercontent.com/99959289/224575526-a22fe274-7b51-4715-86f8-05cd573eff3d.jpg)
 
@@ -143,6 +147,7 @@ The last room of the level has a box that has to be pulled from both sides at th
 **Music and SFX:** -
 
 **Reference to BGM y SFX: -
+
 
 ### Circus (floor 4)
 ![floor4](https://user-images.githubusercontent.com/99959289/224575559-078ca373-0dd1-451a-90ce-dd6efe130699.jpg)
@@ -202,6 +207,7 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 
 **Weapons:** TBD
 
+ 
 #### Weird Wizard Man 
 **Character name:** Weird Wizard Man (Name purposefully ambiguous)
 
@@ -210,6 +216,7 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 **Concept:** An erratic and joyful individual found since the very beginning, that acts somewhat as a guide for the characters, but with vague and sometimes purposefully misleading instructions. Very chaotic and quippy, but with something off about him. 
 Encounter: He appears at the very beginning, and then he can be encountered periodically, as talking to him is the only way to save the game, and he can be asked for help whenever the characters are stuck.
 
+ 
 ### Enemies
 **Name:** Harlequin box
 
@@ -223,6 +230,7 @@ Encounter: He appears at the very beginning, and then he can be encountered peri
 
 **Items:** TBD
 
+ 
 #### The puppet master
 **Name:** The puppet master
 
