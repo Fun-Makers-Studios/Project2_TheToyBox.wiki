@@ -89,9 +89,11 @@
 
 > [GUI Abstract](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#GUI-Abstract)
 
+> [User Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#User-Flow-Diagram)
+
 > [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)
 
-> [Combat Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Combat-Flow )
+> [In-Game Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#In-Game-Flow )
 
 > [Pause Menu Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Pause-Menu-Flow )
 
