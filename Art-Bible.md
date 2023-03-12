@@ -10,8 +10,8 @@ The art style we will be going for is cartoony pixel art. Characters will have w
 
 Concept Art
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/zero.png)
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/zeroUnderworld.png)
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/zero.png | width = 225px ]]
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/zeroUnderworld.png | width = 225px ]]
 
 Pixel Art
 
@@ -19,19 +19,19 @@ Pixel Art
 
 Concept Art
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/sophie.png)
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/sophie.png | width = 225px ]]
 
 Pixel Art
 
 ### Ashley
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/ashley.png)
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/ashley.png | width = 225px ]]
 
 ### Gabriel
 
 Concept Art
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/gabriel.png)
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/gabriel.png | width = 225px ]]
 
 Pixel Art
 
@@ -39,7 +39,7 @@ Pixel Art
 
 Concept Art
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/johnny.png)
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/johnny.png | width = 225px ]]
 
 Pixel Art
 
@@ -51,7 +51,7 @@ Concept Art
 
 Pixel Art
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/mago%20pixel%20art.png)
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/mago%20pixel%20art.png | width = 225px ]]
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document)  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
