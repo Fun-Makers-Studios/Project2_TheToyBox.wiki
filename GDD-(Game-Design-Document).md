@@ -20,8 +20,12 @@ Many different characters with their own stories to tell
 In order to progress, players will have to fight to get to to different places
 
 ## Game mechanics
+The game will be seen from a 2D RPG view (top down view of the map, side view of the characters). Played with a keyboard or a gamepad.
+- Controls: WASD keys
+- Save/Load: When the player talks to the weird wizard he saves the game. The player can load the game in the start menu
 
 ## Game state
+![gamestate](https://user-images.githubusercontent.com/99959289/224577903-d892327b-96eb-4378-8b58-a8b1aa5a93c9.png)
 
 ## Levels
 ### The store
@@ -194,6 +198,70 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 ## Characters
 
 ### Humans and other characters
+#### Zero
+**Character name:** Zero 
+
+**Description:** Curly haired brunette boy with a green cap, a purple jacket, a green and black striped shirt, jeans and sneakers.
+
+**Concept:** Very chill, usually goes with the flow. Cares a lot about their friends and little sister. The player character
+
+**Encounter:** At the beginning of the game
+
+**Abilities:** Escaping
+
+**Weapons:** Yo-yo
+
+#### Sophie
+**Character name:** Sophie
+
+**Description:** Little blond human girl who wears a broken pink dress dirty of sand and mud and a wooden sword in hand. She is younger than the rest of the characters
+
+**Concept:** Energetic and imaginative. She loves playing pretend and will come up with stories about absolutely anything and might put herself in any role in these games. Zero’s little sister, she’ll often end up hanging out with her older sibling and their friends when their parents are at work. She’s the first person to join the party, after a game of hide and seek.
+
+**Encounter:** She’s in the toy shop with Zero and friends, they get separated when sent to the toy world but find each other again in the town (tutorial level)
+
+**Abilities:** Stealing
+
+**Weapons:** Wooden sword
+
+#### Ashley
+**Character name:** Ashley
+
+**Description:** Red-haired human girl with lots of freckles wearing a broken leather jacket, a green shirt, patched jeans and dirty boats.
+
+**Concept:** Headstrong and stubborn, she has always been the kind of person to go head first into any situation, regardless of if it might get her in trouble. The main enabler of most bad ideas in the group and quick to defend her friends when things start going south
+
+**Encounter:** She is one of the friends that enters the shop with the protagonist, after getting separated the player will find her again early in the exploration of the second world.
+
+**Abilities:** Fighting and Defending
+
+**Weapons:** Hammer
+
+#### Gabriel
+**Character name:** Gabriel
+
+**Description:** Black haired boy always with an irritated face wearing a gray sweater, gray pants and sneakers.
+Concept: Rational and easily irritated, he likes whatever it resembles to reality and loves giving you facts of why you are wrong and why he is correct. He hates fantasy, fiction. Good at solving puzzles and has lots of knowledge, so better ask him when you do not know how to continue.
+
+**Encounter:** He is one of the friends that enters the shop with the protagonist, after getting separated the player will find him again early in the exploration of the third world.
+
+**Abilities:** Problem Solving
+
+**Weapons:** Wizard Staff
+
+#### Johnny
+**Character name:** Johnny
+
+**Description:** Describe the detailed physical appearance of the character, if it is human or alien, clothes, etc.
+
+**Concept:** A cocky and impulsive scoundrel. He loves taking risks whenever there is something in it for him, as small as it may be, but his success rate is rather low. Although he is not the brightest one of the bunch, the confidence he has on his half-baked schemes is something to be admired, as well as his ability to talk himself out of consequences for his own actions. 
+
+**Encounter:** He is one of the friends that enters the shop with the protagonist, after getting separated the player will find him again at the end of the fourth world. However, since he is the last friend to be found, enough time has passed for him to have turned into a toy, but he is not just a toy, he is the final boss of the 4th world.
+
+**Abilities:** Bargaining
+
+**Weapons:** Gun
+
 #### Imp
 **Character name:** Imp
 
