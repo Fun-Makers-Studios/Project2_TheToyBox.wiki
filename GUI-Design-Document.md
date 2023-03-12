@@ -3,13 +3,15 @@
 ### Index
 >**1. [GUI Abstract](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#GUI-Abstract)**
 
+> **2. [User Flow Diagram](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#User-Flow-Diagram)**
+
 > **2. [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)**
 
   > > **2.1. [Buttons](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Buttons)**
 
   > > **2.2. [Flow Diagram Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Flow-Diagram-Main-Menu )**
 
-> **3. [Combat Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Combat-Flow )**
+> **3. [In-Game Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#In-Game-Flow )**
 
 > **4. [Pause Menu Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Pause-Menu-Flow )**
 
@@ -74,8 +76,6 @@ Here is a concept created to exemplify this and what it may look like. This conc
 The in-game flow would look the following diagram. This illustrates the pop-up menu into. 
 
 ![Ingameflow](https://user-images.githubusercontent.com/95762889/224396864-d28e56fa-a6ab-4739-a5bb-5c2eb321317b.png)
-
-## Combat Flow
 
 
 ## Pause Menu Flow
