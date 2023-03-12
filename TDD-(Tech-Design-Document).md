@@ -44,6 +44,7 @@ Storage | 500 MB
 #### Assets creation/editing
 * [Adobe Photoshop 2023](https://www.adobe.com/es/products/photoshop.html) (Art)
 * [Aseprite](https://www.aseprite.org/download/) (Art)
+* [Krita](https://krita.org/es/descargar/krita-desktop-es/) (Art) 
 * [Ableton Live](https://www.ableton.com/en/trial/) (Music and Sound)
 
 #### Profiling
