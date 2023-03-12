@@ -47,7 +47,7 @@ Pixel Art
 
 Concept Art
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/IMG-20230301-WA0011.png)
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/IMG-20230301-WA0011.png | width = 225px ]]
 
 Pixel Art
 
