@@ -53,5 +53,19 @@ Pixel Art
 
 [[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/mago%20pixel%20art.png | width = 225px ]]
 
+## Level of Detail
+
+## Camera
+
+## Color Palette
+
+## Atmosphere/Environment
+
+## User interface
+
+## Techincal Guidelines
+
+## References
+
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document)  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
