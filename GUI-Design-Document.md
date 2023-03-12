@@ -5,17 +5,17 @@
 
 > **2. [User Flow Diagram](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#User-Flow-Diagram)**
 
-> **2. [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)**
+> **3. [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)**
 
   > > **2.1. [Buttons](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Buttons)**
 
   > > **2.2. [Flow Diagram Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Flow-Diagram-Main-Menu )**
 
-> **3. [In-Game Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#In-Game-Flow )**
+> **4. [In-Game Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#In-Game-Flow )**
 
-> **4. [Pause Menu Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Pause-Menu-Flow )**
+> **5. [Pause Menu Flow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Pause-Menu-Flow )**
 
-> **5. [Source Studies](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Source-Studies)**
+> **6. [Source Studies](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Source-Studies)**
 
 ***
 
