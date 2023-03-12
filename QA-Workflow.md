@@ -113,6 +113,19 @@ You can use the default labels, or you can create a new label. For more informat
 
 
 ## Process for QA & Testing
+Planning and preparation: The QA team works with the development team to create a QA plan that outlines the testing strategy, testing methodologies, and timelines for each milestone of the project. This plan should also define the scope of testing and the criteria for acceptance of the game. The team also prepares test environments and test cases based on the requirements and design documents.
+
+Unit testing: This is the first stage of testing, where individual components of the game are tested in isolation. The QA team will test the game's code, art assets, and audio elements to ensure that they function as expected.
+
+Functional testing: This is the second stage of testing, where the QA team tests the game's functionality as a whole. The team will test various game mechanics, including movement, combat, and puzzle-solving, to ensure that they work as intended.
+
+Integration testing: This is the third stage of testing, where the QA team tests how different components of the game work together. The team will test how levels, game mechanics, and AI interact with each other to ensure that they work as intended.
+
+Regression testing: This is the final stage of testing, where the QA team tests the game to ensure that any issues or bugs identified during previous testing have been resolved. This is done before each milestone, and prior to the final release of the game.
+
+Documentation and reporting: Throughout the testing process, the QA team documents the testing results and provides feedback to the development team. This includes documenting any bugs, issues, or suggestions for improvements that were found, as well as providing metrics for quality and performance.
+
+By following this process, the QA team can identify and resolve issues early in the development cycle, reducing the overall time and cost of development. This helps to ensure that the final game meets the desired quality standards and provides an enjoyable experience for players.
 
 
 
