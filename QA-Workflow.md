@@ -7,12 +7,10 @@
 5. [Process for QA & Testing](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#process-for-qa--testing)
 
 
-
 ----------------------------------------------------------
 
   
-   
-
+ 
 ## Production Workflow
 
 ### Pre-production
@@ -20,14 +18,14 @@ We created the game concept, including its theme, storyline and characters, but 
 This will have to be checked at a later stage, and the necessary adjustments will be done if necessary.
 
 Weekly meetings.
-Team lead checks tasks
+Team lead checks tasks.
 
 
 ### Production (vertical slice + alpha)
 Main phase of development, where we will create the game's assets, such as art, audio, and code. The game is also tested throughout this phase to identify and fix issues.
 
 2 weekly meetings.
-Weekly release on Friday
+Weekly release on Friday.
 Test release during weekend
 + Performance Report
 + Bug Reports
@@ -37,7 +35,7 @@ Test release during weekend
 This phase involves finalizing the game and preparing it for release. This may include additional testing, bug fixing, and optimizing the game for different platforms.
 
 2 weekly meetings.
-Daily releases
+Daily releases.
 + Performance Report
 + Bug Reports
 
@@ -64,7 +62,6 @@ More info on the subject [here](https://stackoverflow.com/questions/4790564/find
 
 
   
-
 ## Milestone delivery protocol
 
 **Deadlines:** To make sure deadlines are met, enough time should should be alocated for testing, bug fixing, and any other necessary changes before delivery.
@@ -89,26 +86,28 @@ More info on the subject [here](https://stackoverflow.com/questions/4790564/find
 The QA team should identify and report any bugs found in the game that impact its functionality, usability, or performance, providing detailed information on how to reproduce the issue and the expected outcome.
 
 ### Github Issues
-During release tests, any issues will be reported on GitHub Issues. A template must be followed to keep it simple and understandable.
+During release tests, any issues will be reported on GitHub Issues. A template must be followed to keep it simple and understandable. See the example below:
+
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/QA/Template.png)
 
-In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click Open a blank issue.
 
-Filling in information
 Give your issue a descriptive title. The title should convey at a glance what the issue is about.
 
 Add a description that explains the purpose of the issue, including any details that might help resolve the issue. For example, if this is a bug report, describe the steps to reproduce the bug, the expected result, and the actual result.
 
 
-Adding labels
-Add a label to categorize your issue. For example, you might use a bug label and a good first issue label to indicate that an issue is a bug that a first-time contributor could pick up. Users can filter issues by label to find all issues that have a specific label.
 
+### Adding labels
+Add one of the following labels to categorize your issue. 
 You can use the default labels, or you can create a new label. For more information, see "[Managing labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels)."
 
-issue with labels
-More info [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart).
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/QA/labels.png)
 
-
+### Other utilities
+**Asignees:** Members assigned to fix the bug.
+**Labels:** The labels explained.
+**Projects:** This will not be used as we are working in only one project.
+**Milestone:** The bug will be assigned in the week it was found.
 
 ## Process for QA & Testing
 
