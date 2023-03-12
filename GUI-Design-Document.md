@@ -1,6 +1,6 @@
 # GUI Design Document
 
-> ### Index
+### Index
 >**1. [GUI Abstract](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#GUI-Abstract)**
 
 > **2. [Main Menu](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document#Main-Menu)**
