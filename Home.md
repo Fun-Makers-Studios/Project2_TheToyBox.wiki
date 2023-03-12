@@ -35,20 +35,19 @@ This is a college group project to create an RPG game with a turn based combat.
 
 [Github account](https://github.com/AriSevcik)
 
+**Júlia Serra**
+
+[Github account](https://github.com/softdrawss)
+
 ### UI
 **Rylan Graham**
 
 [Github account](https://github.com/RylanJGraham)
 
-### Art
+### Art & Audio
 **Xavier Alcañiz**
 
 [Github account](https://github.com/StarvinXarvin)
-
-### Audio
-**Júlia Serra**
-
-[Github account](https://github.com/softdrawss)
 
 ## Index
 
