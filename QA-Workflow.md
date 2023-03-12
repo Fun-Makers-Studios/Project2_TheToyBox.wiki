@@ -38,6 +38,7 @@ This phase involves finalizing the game and preparing it for release. This may i
 Daily releases
 + Performance Report
 + Bug Reports
+<br/>
 
 
 
@@ -57,6 +58,7 @@ Visual Studio 2019 has a decent memory analysis tool, it may be used interactive
 The main idea is to take a snapshot of the heap at the beginning and at the end of the process, then to compare the states of memory to detect potential memory leaks.
 
 https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-application-with-visual-studio
+<br/>
 
 
 
@@ -75,7 +77,7 @@ https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-applicat
 **Resolving issues:** The development team should work to resolve any issues or bugs that are identified, prioritizing those that are critical to the game's functionality or usability.
 
 **Review and acceptance:** Once all of the requirements have been met and all issues have been resolved, the milestone should be reviewed by all stakeholders involved in the project. If the milestone meets all of the requirements and is considered acceptable, it can be delivered to the next stage of development.
-
+<br/>
 
 
 ## Bugs
@@ -83,13 +85,7 @@ https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-applicat
 The QA team should identify and report any bugs found in the game that impact its functionality, usability, or performance, providing detailed information on how to reproduce the issue and the expected outcome.
 
 ### Github Issues
-
-
-
-
-
-
-
+<br/>
 
 
 ## Process for QA & Testing
