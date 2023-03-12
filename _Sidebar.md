@@ -47,13 +47,19 @@
 
 ***
 
-> []()
+> [Purpose](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#purpose)
 
->>  []()
+> [Background](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#background)
 
-> []()
+> [Requirements](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#requirements)
 
-> []()
+> [Detailed design](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#detailed-design)
+
+> [Implementation plan](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#implementation-plan)
+
+> [Performance budgets](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#performance-budgets)
+
+> [Build delivery method](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/TDD-(Tech-Design-Document)#build-delivery-method)
 
 ***
 
