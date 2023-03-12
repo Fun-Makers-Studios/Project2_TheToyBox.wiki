@@ -1,6 +1,10 @@
 # Index
 
 1. [Production Workflow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#production-workflow)
+2. [QA Software](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#qa-software)
+3. [Milestone delivery protocol](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#production-workflow)
+4. [Bugs](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#production-workflow)
+5. [Process for QA & Testing](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#production-workflow)
 
      
 
