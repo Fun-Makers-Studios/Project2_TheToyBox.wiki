@@ -10,7 +10,7 @@ This is a project asked to be made by the UPC for Project 2 subject. Our team wa
 
 ## Requirements
 
-By now this is just a guess, it will be updated during the development. The game will be launched for PC only at first.
+By now this is just a guess, it will be updated during the development. The game will be launched for PC only.
 
 <html>
 <body>
