@@ -25,6 +25,8 @@ In order to progress, players will have to fight to get to to different places
 
 ## Levels
 ### The store
+![store](https://user-images.githubusercontent.com/99959289/224575587-63f76e1e-4623-4128-98f2-305c923f76b1.jpg)
+
 Introduction level
 
 **Description:** A gigantic toy store, with many shelves and some elaborate displays. Every display corresponds to one of the zones of the toy world. There, the player will be able to walk around and talk to their friends who are each looking at the zone that they’ll later be sent to. In some of the shelves there is stuff the player can grab, that will be transformed into items and weapons after entering the world of toys. After looking at the circus display, the player is sent to the toy world
@@ -40,6 +42,8 @@ Introduction level
 **Reference to BGM and SFX:** -
 
 ### The town
+![town](https://user-images.githubusercontent.com/99959289/224575576-ef85af4b-8eb6-41a4-bff7-899ca7c7c75b.jpg)
+
 Tutorial. The first place the player finds after entering the Toy Box
 
 **Description:** The level starts in the entrance of the town, trees on one side and houses with closed doors on the other, Sophie isn’t with Zero so they go forward to look for her. They find the Weird Wizard who saves the game, when asked about where the rest of the group is he tells Zero to explore the town and disappears. 
@@ -55,25 +59,114 @@ Going back to the line after this, Imp will find Zero and Sophie and bring them 
 
 **Enemies:** Angry shopkeeper
 
-**Items:** TBD
+**Items:** Rope
 
-**Characters:** Weird Wizard, Imp, Sophie, kids, town’s toys, shopkeeper
+**Characters:** Weird Wizard Man, Imp, Sophie, kids, town’s toys, shopkeeper
 
 **Music and SFX:** -
 
 **Reference to BGM and SFX:** -
 
 ### Circus (floor 1)
+
 World 1, level 1. After entering the circus.
+![floor1](https://user-images.githubusercontent.com/99959289/224575416-cfd0616e-55af-4c18-9aea-06d56e759c1b.jpg)
+
+**Description:** Zero and Sophie enter the circus and watch the show, they are approached by the wizard who watches with them and turns their attention towards the backstage door, saying that going in there might help them get to their other friends. The siblings hide and wait until everyone is gone. 
+
+They go toward the door and find a number pad with six numbers to fill. The numbers can be found in papers around the stage and seats. Into the door there is a hall that changes colors as it progresses and they get to the changing rooms. Players can grab stuff there and they have to put the colored boxes in the order of the colors on the hall to open the door. After getting everything in place only a hook appears in the door, Imp comes from behind and asks what they’re doing and tells them to get out. After a lot of convincing, Imp uses their string to pull the hook and open the door. They go away murmuring about how they are going to get in trouble for this.
+
+Into the doors there are two rooms that have almost the same objects inside, the player needs to flip the switches so that the second room mirrors the first so the door opens. In the next room there is just the wizard and the stairs to the next room, the wizard is eager.	
+Objectives: Hide until the end of the show. Open the door using the number pad. Put the correct colored boxes in the line. Make the switches and objects in the second room mirror the first one. Go downstairs to the next level
+
+**Enemies:** Marionettes, Stuffed animals
+
+**Items:** Hand mirror (3), fuse
+
+**Characters:** Zero, Sophie, Imp, Weird Wizard
+
+**Music and SFX:** -
+
+**Reference to BGM and SFX:** -
 
 ### Circus (floor 2)
+![floor2](https://user-images.githubusercontent.com/99959289/224575502-e2cdc0a8-9bd0-44e7-9c80-d222d49c6550.jpg)
+
 World 1, level 2. After going down stairs from the first level
 
+**Description:** In this level there starts to be a lot of hand imagery and more pulleys are visible but there still is a lot of circus stuff around. 
+After going downstairs, Zero and Sophie find themselves in a room with a square in the middle and a bunch of little squares scattered around, the player must put the pieces together to form a hand symbol and the door to the next room opens up.
+
+In this room there are some columns and statues that have to be pushed into place, the two biggest ones are impossible to push and after inspecting them a few times Imp appears again. They look different, like their face has been replaced by a mask and they have more strings than before, they go from begging the siblings to get away from the circus to encouraging them forward. They help pull the objects to a place they can be pushed but seems horrified to have done it just after it. They run away again. The player finishes pushing and the door is open.
+
+In the next room there is a laser going from one side to the other, a crystal in the middle and two eyes in the upper wall. Using the mirrors that can be found in the previous level, the player has to move where the laser goes toward so it hits both of the eyes. After finishing this puzzle the next door opens.
+
+There’s a hall, the wizard is there and tells you to be careful, but not to worry, he’ll make sure to get you back if you aren’t and gives you a healing orb. A scream is heard from the other room.
+
+There is nothing in this room except for a surprise box in the center of it. The player winds up the box and out of it comes Imp, but they’re completely changed, they start attacking, the battle against Harlequin Box starts. The battle is won when all the strings on Imp are cut off, the player can choose to save Imp using the healing orb which gets them back to how they were at the beginning or leaving them there. Regardless of the decision, before going to the next level, Imp talks about how there is a portal that can get the group to other places, maybe they can find their friends, maybe they can get out of this wretched place.
+
+The player pushes the box and there is a ladder to the next zone.
+
+**Objectives:** Put together the pieces to open the door. Push/pull the statues to the right place to open the door. Make the laser hit the eyes to open the door. Defeat Harlequin Box.
+
+**Enemies:** Marionettes, Stuffed animals, Hand puppets, Harlequin Box
+
+**Items:** Fuse, healing orb
+
+**Characters:** Zero, Sophie, Imp, Weird Wizard
+
+**Music and SFX:** -
+
+**Reference to BGM y SFX:** -
+
 ### Circus (floor 3)
+![floor3](https://user-images.githubusercontent.com/99959289/224575526-a22fe274-7b51-4715-86f8-05cd573eff3d.jpg)
+
 World 1, level 3. After the fight against Harlequin Box
 
+**Description:** In this level the cult factor of the circus is on full show, hands, eyes and every enemy is wearing some kind of robes.
+
+In the first room there’s a pulley system connecting to a machine, the player has to fix it using the gears that are found in the floor and connecting everything up, if the player has Imp in their party, they can fix the last part which is a missing rope in the pulleys part, if not, the player has to buy the rope from a stall at the market in the town.
+
+After opening the door there is a maze, a text that clues that there are 6 buttons inside that the party needs to push in order to progress, the wizard is beside the door of the maze in order to save and says that as long as the lights are on, everything will be fine, Zero questions what that means, Imp (if in the party) says it makes sense to them but isn’t sure why.
+
+The last room of the level has a box that has to be pulled from both sides at the same time and below it there is a vent, using a screwdriver that is hidden in the maze, the player opens the vent and the party goes in.
+
+**Objectives:** Fix the pulley system to get the door open. Press all the buttons on the maze to open the door. Push the box and open the vent with a screwdriver.
+
+**Enemies:** hand puppets, hand-rod puppets/cultists
+
+**Items:** Fuse, screwdriver
+
+**Characters:** Zero, Sophie, Imp (if in party), Weird Wizard
+
+**Music and SFX:** -
+
+**Reference to BGM y SFX: -
+
 ### Circus (floor 4)
+![floor4](https://user-images.githubusercontent.com/99959289/224575559-078ca373-0dd1-451a-90ce-dd6efe130699.jpg)
+
 World 1, final level. After going into the vents
+
+**Description:** The room is mostly dark, if Imp is with the party they’ll say that they’ve never been so deep within the circus. The room has a small low light that goes lower periodically, when at its lowest, eyes and hands can be seen.
+
+Using the fuses found in levels before, the player activates the lights completely and sees the portal, the party starts going over there but before they can get to it the light turns off completely. The puppet master can be seen in all its glory.
+
+After defeating the puppet master the zone is freed and there are no more enemies, players can choose to go back and talk to the NPCs. 
+When going to the portal they go to the next world. In the case of the demo, the game ends here
+
+**Objectives:** Turn on the lights. Defeat The Puppet Master. Get to the portal
+
+**Enemies:** The Puppet Master
+
+**Items:** Number the items the player or the enemies can use and that appear in this level. If no items appear, this can be omitted.
+
+**Characters:** The characters that appear in this, similarly, this camp can be omitted if there aren’t any.
+
+**Music and SFX:** -
+
+**Reference to BGM y SFX:** -
 
 ## Progression
 Every character has a purpose in the learning process of the player, as well as giving the player information about their relationships between the other characters, the player and themselves.
