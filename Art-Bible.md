@@ -19,7 +19,7 @@ Pixel Art
 
 Concept Art
 
-[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/sophie.png | width = 225px ]]
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/sophie.png | width = 300px ]]
 
 Pixel Art
 
