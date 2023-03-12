@@ -84,7 +84,9 @@ And last but not least, we would have to pay to register our video game (softwar
 
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Registration_Taxes.png?raw=true)
 
-All in all, taking everything into account, the final budget for the development process of _The Toy Box_ video game would be of **38.060,97€**.
+Apart from all the previous budgets, we would reserve a **fund of 4.000€** for some potential issues that we could encounter during the development. These costs would cover material maintenance, outsourcing of experts in some unknown areas, etc.
+
+All in all, taking everything into account, the final budget for the development process of _The Toy Box_ video game would be of **42.060,97€**.
 
 ***
 
