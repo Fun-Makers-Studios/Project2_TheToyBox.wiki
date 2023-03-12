@@ -4,7 +4,7 @@ The Toy Box is a role playing game in which a group of friends go into a giganti
 
 In Toy Box, players will travel through the four zones of the world, each of these zones will have a different theme. While exploring the world, players will find many different characters, some friendly and some not, while trying to get all of their group back together and get back to the real world.
 
-## Game Pillars:
+## Game Pillars
 The main game pillars of the game are:
 
 ### Story
@@ -185,6 +185,56 @@ Ashley will appear in the second world. The main objective of this character is 
 Gabriel is the fourth human character and will appear in the third world. Because of his well-known intelligence and temper, he will teach the player how to solve very complicated puzzles and levels in order to continue the game by putting them in contact with puzzles and giving them clues if they fail to solve them a fixed number of times. This clues will be given with dialogue without stating the solution of the puzzle.
 
 Johnny is the last character of the friend group to be introduced, and so the final boss. It would conclude the story by revealing the last part of the plot, and will encourage the player to understand their combos and ways to fight in order to defeat him.
+
+## Characters
+
+### Humans and other characters
+#### Imp
+**Character name:** Imp
+
+**Description:** Originally a human but now part toy, dressed like a harlequin. Gets more toy elements and more strings every time they appear (clown make-up, change of proportions, constant smile). After joining the party they go back to how they were at the first meeting, some of the strings still hanging from their wrists
+
+**Concept:** A showman, a flirt and incredibly lonely; Imp has been in the Toy Box for a few years by the time the player shows up and is very excited about the possibility of other humans to talk to (even if they are not quite human anymore). Imp joined the circus because they wanted to be on stage and when they figured out what was going on behind the scenes they were already too tangled up to get out on their own. They’ll try to get Zero and Sophi out before they get tangled up too but, since that’s not what the leader wants, Imp ends up with more strings that control them and slowly loses themselves to the circus hivemind until they transform into Harlequin box and the player either helps them cut their strings or kills them. 
+
+**Encounter:** They first appear in the town, subtly trying to tell you that there is something wrong in the circus while also inviting you in. Imp appears in every level after that and is the mid boss for the circus zone at the end of Circus lv.2. They can be brought into your party after the fight.
+
+**Abilities:** Pulling
+
+**Weapons:** TBD
+
+#### Weird Wizard Man 
+**Character name:** Weird Wizard Man (Name purposefully ambiguous)
+
+**Description:** His appearance does not match any of the 4 world aesthetics. He is an old unkempt man with a bushy gray beard, wizard hat, colored nose, bathrobe, tie, casio watch and slippers.
+
+**Concept:** An erratic and joyful individual found since the very beginning, that acts somewhat as a guide for the characters, but with vague and sometimes purposefully misleading instructions. Very chaotic and quippy, but with something off about him. 
+Encounter: He appears at the very beginning, and then he can be encountered periodically, as talking to him is the only way to save the game, and he can be asked for help whenever the characters are stuck.
+
+### Enemies
+**Name:** Harlequin box
+
+**Description:** Imp transformed against their will, they have tens of strings in order to control them and is trapped inside a box until it’s winded. No face, just two theater masks they change in the battle. Full harlequin getup.
+
+**Encounter:** At the end of Circus lv.2, mid boss
+
+**Abilities:** TBD
+
+**Weapons:** TBD
+
+**Items:** TBD
+
+#### The puppet master
+**Name:** The puppet master
+
+**Description:** Godlike entity that controls every single inhabitant of the circus world. He only appears when there is complete darkness, and what is visible are its eyes, its mouth and its several six-fingered hands. 
+
+**Encounter:** At Circus lv.4 after the puzzle
+
+**Abilities:** TBD
+
+**Weapons:** TBD
+
+**Items:** TBD
 
 ***
 
