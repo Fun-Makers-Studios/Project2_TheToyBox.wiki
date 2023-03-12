@@ -22,7 +22,7 @@ In order to progress, players will have to fight to get to to different places
 ## Game mechanics
 The game will be seen from a 2D RPG view (top down view of the map, side view of the characters). Played with a keyboard or a gamepad.
 - Controls: WASD keys
-- Save/Load: When the player talks to the weird wizard he saves the game. The player can load the game in the start menu
+- Save/Load: When the player talks to the Weird Wizard Man he saves the game. The player can load the game in the start menu
 
 ## Game state
 ![gamestate](https://user-images.githubusercontent.com/99959289/224577903-d892327b-96eb-4378-8b58-a8b1aa5a93c9.png)
@@ -39,7 +39,7 @@ Introduction level
 
 **Items:** TBD
 
-**Characters:** Zero, Sophi, Ashley, Gabriel, Johnny
+**Characters:** Zero, Sophie, Ashley, Gabriel, Johnny
 
 **Music and SFX:** -
 
@@ -51,7 +51,7 @@ Introduction level
 
 Tutorial. The first place the player finds after entering the Toy Box
 
-**Description:** The level starts in the entrance of the town, trees on one side and houses with closed doors on the other, Sophie isn’t with Zero so they go forward to look for her. They find the Weird Wizard who saves the game, when asked about where the rest of the group is he tells Zero to explore the town and disappears. 
+**Description:** The level starts in the entrance of the town, trees on one side and houses with closed doors on the other, Sophie isn’t with Zero so they go forward to look for her. They find the Weird Wizard Man who saves the game, when asked about where the rest of the group is he tells Zero to explore the town and disappears. 
 
 If the player goes to the market, they’ll find the wizard that tells them to get what they want from the stalls. This triggers a fight with an angry shopkeeper for stealing while the wizard explains how fighting works. The player will be banned for shopping in the market, and going there starts a fight until the player gives a specific item to the stall owner in the entrance. 
 If the player goes into the town to the plaza, they’ll see a group of dolls gathered there watching someone do publicity for the circus. After the person finishes the speech, who looks slightly less toy-like than the rest of the people in the town, goes to the player to introduce themselves and reveals their name. Imp says to the player that they should try to get tickets for the circus and that Imp will make sure they get the best seats. After this, they go away to the entrance of the circus. 
@@ -89,7 +89,7 @@ Objectives: Hide until the end of the show. Open the door using the number pad. 
 
 **Items:** Hand mirror (3), fuse
 
-**Characters:** Zero, Sophie, Imp, Weird Wizard
+**Characters:** Zero, Sophie, Imp, Weird Wizard Man
 
 **Music and SFX:** -
 
@@ -120,7 +120,7 @@ The player pushes the box and there is a ladder to the next zone.
 
 **Items:** Fuse, healing orb
 
-**Characters:** Zero, Sophie, Imp, Weird Wizard
+**Characters:** Zero, Sophie, Imp, Weird Wizard Man
 
 **Music and SFX:** -
 
@@ -146,7 +146,7 @@ The last room of the level has a box that has to be pulled from both sides at th
 
 **Items:** Fuse, screwdriver
 
-**Characters:** Zero, Sophie, Imp (if in party), Weird Wizard
+**Characters:** Zero, Sophie, Imp (if in party), Weird Wizard Man
 
 **Music and SFX:** -
 
