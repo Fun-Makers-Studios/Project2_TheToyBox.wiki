@@ -105,9 +105,13 @@ You can use the default labels, or you can create a new label. For more informat
 
 ### Other utilities
 **Asignees:** Members assigned to fix the bug.
+
 **Labels:** The labels explained.
+
 **Projects:** This will not be used as we are working in only one project.
+
 **Milestone:** The bug will be assigned in the week it was found.
+
 
 ## Process for QA & Testing
 
