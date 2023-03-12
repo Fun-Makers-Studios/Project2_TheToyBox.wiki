@@ -45,7 +45,7 @@
 
 > [Progression](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#progression)
 
-> [Characters](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#game-mechanics)
+> [Characters](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#characters-1)
 
 ***
 
