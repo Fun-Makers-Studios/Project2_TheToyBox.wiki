@@ -65,8 +65,6 @@ More info on the subject [here](https://stackoverflow.com/questions/4790564/find
 ## Milestone delivery protocol
 
 **Deadlines:** To make sure deadlines are met, enough time should be allocated for testing, bug fixing, and any other necessary changes before delivery.
-* Sprint
-* Deliveries
 
 **Checklist:** Requirements that must be met before the milestone can be considered complete. This may include specific features that must be implemented, art assets that must be completed, and other quality assurance requirements.
 
