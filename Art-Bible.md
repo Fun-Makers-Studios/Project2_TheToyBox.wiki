@@ -55,6 +55,12 @@ Pixel Art
 
 ## Level of Detail
 
+Most characters will have 2 levels of detail:
+
+ - _World:_ Full-body sprite with a full set of animation for both map exploration and combat. 
+
+ - _Portrait:_ Whenever a character talks, a sprite of their face will appear in the dialog box with a greater level of detail.
+
 ## Camera
 
 The camera view of Toy Box will be the well known RPG camera, which is similar to the Top-Down view, but tilted so that sprites look like their being seen from the side instead of from the top.
@@ -75,9 +81,15 @@ _The Pantheon:_ A gargantuan, overwheling and dimly lit nave full of towering pi
 
 ## User interface
 
+TBD
+
 ## Techincal Guidelines
 
+For characters, the average size for world sprites will be 16x32px, and for portraits it will be 32x32px.
+
 ## References
+
+The art style is influenced by modern cartoons like Adventure Time, Gravity Falls and Regular Show. For concepts, there's also been inspiration from Deltarune and Undertale, Toy Story, Jim Henson's Muppets, The Lego Movie and The Sopranos.
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document)  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
