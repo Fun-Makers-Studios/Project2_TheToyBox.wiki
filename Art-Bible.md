@@ -6,11 +6,41 @@ The art style we will be going for is cartoony pixel art. Characters will have w
 
 ## Character Art
 
-### Main character: Zero
-
+### Zero
+Concept Art
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/zero.png)
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/zeroUnderworld.png)
 
+Pixel Art
 
+### Sophie
+Concept Art
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/sophie.png)
+
+Pixel Art
+
+### Ashley
+
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/ashley.png)
+
+### Gabriel
+Concept Art
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/gabriel.png)
+
+Pixel Art
+
+### Johnny
+Concept Art
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/johnny.png)
+
+Pixel Art
+
+### Weird Wizard Man
+Concept Art
+https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/IMG-20230301-WA0011.png
+
+Pixel Art
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/mago%20pixel%20art.png)
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GUI-Design-Document)  [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
