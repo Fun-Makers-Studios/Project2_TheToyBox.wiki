@@ -1,6 +1,95 @@
-# QA Workflow
+# Index
 
-QA Workflow page starts here.
+1. [Production Workflow](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#production-workflow)
+
+     
+
+----------------------------------------------------------
+
+
+
+##Production Workflow
+
+- pre-production
+We created the game concept,including its theme, storyline and characters, but since we were short on time, we couldn't get into prototyping to test if everything made sense and was fun.
+This will have to be checked at a later stage, and the necessary adjustments will be done if necessary.
+
+Weekly meetings.
+Team lead checks tasks
+
+
+- production (vertical slice + alpha)
+Main phase of development, where we will create the game's assets, such as art, audio, and code. The game is also tested throughout this phase to identify and fix issues.
+
+2 weekly meetings.
+Weekly release on friday
+Test release during weekend
++ Performance Report
++ Bug Reports
+
+
+- post-production (gold)
+This phase involves finalizing the game and preparing it for release. This may include additional testing, bug fixing, and optimizing the game for different platforms.
+
+2 weekly meetings.
+Daily releases
++ Performance Report
++ Bug Reports
+
+
+
+##QA Software
+
+- Optick: C++ Profiler For Games
+
+"Optick is a super-lightweight C++ profiler for Games.
+It provides access for all the necessary tools required for efficient performance analysis and optimization:
+instrumentation, switch-contexts, sampling, GPU counters."
+https://github.com/bombomby/optick
+
+
+- Visual Studio Memory Analysis
+
+Visual Studio 2019 has a decent memory analysis tool, it may be used interactively while debugging or by programming.
+The main idea is to take a snapshot of the heap at the beginning and at the end of the process, then to compare the states of memory to detect potential memory leaks.
+
+https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-application-with-visual-studio
+
+
+
+##Milestone delivery protocol
+
+Deadlines: To make sure deadlines are met, enough time should should be alocated for testing, bug fixing, and any other necessary changes before delivery.
+- Sprint
+- Deliveries
+
+Checklist: Requirements that must be met before the milestone can be considered complete. This may include specific features that must be implemented, art assets that must be completed, and other quality assurance requirements.
+
+Conducting QA testing: The QA team should conduct thorough testing of the milestone to identify any issues or bugs that need to be addressed. The testing should be conducted according to the QA plan, which outlines the testing methodology and criteria for acceptance.
+
+Reporting issues: The QA team should report any issues or bugs that are identified during testing to the development team, along with detailed information on how to reproduce the issue and the expected outcome.
+
+Resolving issues: The development team should work to resolve any issues or bugs that are identified, prioritizing those that are critical to the game's functionality or usability.
+
+Review and acceptance: Once all of the requirements have been met and all issues have been resolved, the milestone should be reviewed by all stakeholders involved in the project. If the milestone meets all of the requirements and is considered acceptable, it can be delivered to the next stage of development.
+
+
+
+##Bugs
+
+The QA team should identify and report any bugs found in the game that impact its functionality, usability, or performance, providing detailed information on how to reproduce the issue and the expected outcome.
+
+Github Issues
+
+
+
+
+
+
+
+
+
+##Process for QA & Testing
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
