@@ -104,16 +104,17 @@ You can use the default labels, or you can create a new label. For more informat
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/QA/labels.png)
 
 ### Other utilities
-**Asignees:** Members assigned to fix the bug.
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/QA/utilities.png)
+* **Asignees:** Members in charge of fixing the bug.
+* **Labels:** Previously explained.
+* **Projects:** Useful if working in multiple projects.
+* **Milestone:** Assign the Issue to the week it was found.
 
-**Labels:** The labels explained.
-
-**Projects:** This will not be used as we are working in only one project.
-
-**Milestone:** The bug will be assigned in the week it was found.
 
 
 ## Process for QA & Testing
+
+
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
