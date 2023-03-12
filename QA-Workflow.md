@@ -6,22 +6,22 @@
 4. [Bugs](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#bugs)
 5. [Process for QA & Testing](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#process-for-qa--testing)
 
-     
+
 
 ----------------------------------------------------------
 
 
 ## Production Workflow
 
-- pre-production
-We created the game concept,including its theme, storyline and characters, but since we were short on time, we couldn't get into prototyping to test if everything made sense and was fun.
+### pre-production
+We created the game concept, including its theme, storyline and characters, but since we were short on time, we couldn't get into prototyping to test if everything made sense and was fun.
 This will have to be checked at a later stage, and the necessary adjustments will be done if necessary.
 
 Weekly meetings.
 Team lead checks tasks
 
 
-- production (vertical slice + alpha)
+### production (vertical slice + alpha)
 Main phase of development, where we will create the game's assets, such as art, audio, and code. The game is also tested throughout this phase to identify and fix issues.
 
 2 weekly meetings.
@@ -31,7 +31,7 @@ Test release during weekend
 + Bug Reports
 
 
-- post-production (gold)
+### post-production (gold)
 This phase involves finalizing the game and preparing it for release. This may include additional testing, bug fixing, and optimizing the game for different platforms.
 
 2 weekly meetings.
@@ -43,7 +43,7 @@ Daily releases
 
 ## QA Software
 
-- Optick: C++ Profiler For Games
+### Optick: C++ Profiler For Games
 
 "Optick is a super-lightweight C++ profiler for Games.
 It provides access for all the necessary tools required for efficient performance analysis and optimization:
@@ -51,7 +51,7 @@ instrumentation, switch-contexts, sampling, GPU counters."
 https://github.com/bombomby/optick
 
 
-- Visual Studio Memory Analysis
+### Visual Studio Memory Analysis
 
 Visual Studio 2019 has a decent memory analysis tool, it may be used interactively while debugging or by programming.
 The main idea is to take a snapshot of the heap at the beginning and at the end of the process, then to compare the states of memory to detect potential memory leaks.
