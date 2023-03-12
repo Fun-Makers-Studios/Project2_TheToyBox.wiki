@@ -7,8 +7,7 @@
 ----------------------------------------------------------
 
 
-
-##Production Workflow
+## Production Workflow
 
 - pre-production
 We created the game concept,including its theme, storyline and characters, but since we were short on time, we couldn't get into prototyping to test if everything made sense and was fun.
@@ -38,7 +37,7 @@ Daily releases
 
 
 
-##QA Software
+## QA Software
 
 - Optick: C++ Profiler For Games
 
@@ -57,7 +56,7 @@ https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-applicat
 
 
 
-##Milestone delivery protocol
+## Milestone delivery protocol
 
 Deadlines: To make sure deadlines are met, enough time should should be alocated for testing, bug fixing, and any other necessary changes before delivery.
 - Sprint
@@ -75,7 +74,7 @@ Review and acceptance: Once all of the requirements have been met and all issues
 
 
 
-##Bugs
+## Bugs
 
 The QA team should identify and report any bugs found in the game that impact its functionality, usability, or performance, providing detailed information on how to reproduce the issue and the expected outcome.
 
@@ -89,7 +88,7 @@ Github Issues
 
 
 
-##Process for QA & Testing
+## Process for QA & Testing
 
 ***
 [< Previous page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible)
