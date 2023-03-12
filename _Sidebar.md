@@ -33,13 +33,19 @@
 
 ***
 
-> []()
+> [Summary](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#summary)
 
->>  []()
+> [Game Pillars](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#summary)
 
-> []()
+> [Game Mechanics](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#game-mechanics)
 
-> []()
+> [Game state](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#game-state)
+
+> [Levels](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#levels)
+
+> [Progression](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#progression)
+
+> [Characters](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document)#game-mechanics)
 
 ***
 
