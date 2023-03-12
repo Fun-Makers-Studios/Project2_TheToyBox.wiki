@@ -13,7 +13,7 @@
 
 ## Production Workflow
 
-### pre-production
+### Pre-production
 We created the game concept, including its theme, storyline and characters, but since we were short on time, we couldn't get into prototyping to test if everything made sense and was fun.
 This will have to be checked at a later stage, and the necessary adjustments will be done if necessary.
 
@@ -21,7 +21,7 @@ Weekly meetings.
 Team lead checks tasks
 
 
-### production (vertical slice + alpha)
+### Production (vertical slice + alpha)
 Main phase of development, where we will create the game's assets, such as art, audio, and code. The game is also tested throughout this phase to identify and fix issues.
 
 2 weekly meetings.
@@ -31,7 +31,7 @@ Test release during weekend
 + Bug Reports
 
 
-### post-production (gold)
+### Post-production (gold)
 This phase involves finalizing the game and preparing it for release. This may include additional testing, bug fixing, and optimizing the game for different platforms.
 
 2 weekly meetings.
