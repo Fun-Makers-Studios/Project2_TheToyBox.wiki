@@ -27,7 +27,7 @@ Team lead checks tasks
 Main phase of development, where we will create the game's assets, such as art, audio, and code. The game is also tested throughout this phase to identify and fix issues.
 
 2 weekly meetings.
-Weekly release on friday
+Weekly release on Friday
 Test release during weekend
 + Performance Report
 + Bug Reports
@@ -48,10 +48,11 @@ Daily releases
 
 ### Optick: C++ Profiler For Games
 
-"Optick is a super-lightweight C++ profiler for Games.
+>"Optick is a super-lightweight C++ profiler for Games.
 It provides access for all the necessary tools required for efficient performance analysis and optimization:
 instrumentation, switch-contexts, sampling, GPU counters."
-https://github.com/bombomby/optick
+
+Check Optick's git repository [here](https://github.com/bombomby/optick).
 
 
 ### Visual Studio Memory Analysis
@@ -59,7 +60,7 @@ https://github.com/bombomby/optick
 Visual Studio 2019 has a decent memory analysis tool, it may be used interactively while debugging or by programming.
 The main idea is to take a snapshot of the heap at the beginning and at the end of the process, then to compare the states of memory to detect potential memory leaks.
 
-https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-application-with-visual-studio
+More info on the subject [here](https://stackoverflow.com/questions/4790564/finding-memory-leaks-in-a-c-application-with-visual-studio).
 
 
   
