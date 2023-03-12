@@ -64,7 +64,7 @@ More info on the subject [here](https://stackoverflow.com/questions/4790564/find
   
 ## Milestone delivery protocol
 
-**Deadlines:** To make sure deadlines are met, enough time should should be alocated for testing, bug fixing, and any other necessary changes before delivery.
+**Deadlines:** To make sure deadlines are met, enough time should be allocated for testing, bug fixing, and any other necessary changes before delivery.
 * Sprint
 * Deliveries
 
