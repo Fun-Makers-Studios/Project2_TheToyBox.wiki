@@ -4,7 +4,7 @@
 2. [QA Software](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#qa-software)
 3. [Milestone delivery protocol](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#milestone-delivery-protocol)
 4. [Bugs](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#bugs)
-5. [Process for QA & Testing](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#process-for-qa-&-testing)
+5. [Process for QA & Testing](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/QA-Workflow/#process-for-qa--testing)
 
      
 
