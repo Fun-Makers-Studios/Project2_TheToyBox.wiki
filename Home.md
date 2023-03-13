@@ -50,7 +50,5 @@ In Toy Box, players will travel through the four zones of the world, each of the
 
 [Github account](https://github.com/StarvinXarvin)
 
-## Index
-
 ***
 [< Next page >](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))
