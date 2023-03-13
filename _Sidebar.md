@@ -25,8 +25,6 @@
 
 >>   [Audio](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#audio)
 
-> [Index](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki#index)
-
 ***
 
 [**1. GDD (Game Design Document)**](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/GDD-(Game-Design-Document))
@@ -137,13 +135,13 @@
 
 > [Audio Bible](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#audio-bible)
 
->> [Music](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#music)
+> [Music](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#music)
 
->>> [Style](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#style)
+>> [Style](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#style)
 
->>> [Tracks](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#tracks)
+>> [Tracks](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#tracks)
 
->> [Sound Effects](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#sound-effects)
+> [Sound Effects](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#sound-effects)
 
 ***
 
