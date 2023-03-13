@@ -135,13 +135,15 @@
 
 ***
 
-> []()
+> [Audio Bible](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#audio-bible)
 
->>  []()
+>> [Music](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#music)
 
-> []()
+>>> [Style](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#style)
 
-> []()
+>>> [Tracks](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#tracks)
+
+>> [Sound Effects](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Audio-Bible#sound-effects)
 
 ***
 
