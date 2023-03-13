@@ -87,6 +87,10 @@ _The Crypt:_ After the basement, they reach the crypt. This area is composed of 
 
 _The Pantheon:_ A gargantuan, overwheling and dimly lit nave full of towering pillars with six-fingered hands on top, all with strings tied to the fingers that converge in a single idol at the end of the pantheon. A single, human-size statue with a hand instead of a head and no arms, with every single string present in the world coming out of its arm holes. This ominous shrine has a lighting mechanism that the players will need to figure out if they want the slimmest chance to exit this increasingly uncanny region, but little do they know that the entity the Cultists told them about is watching them and will not let them leave.
 
+Concept Art
+
+
+
 ## User interface
 
 TBD
