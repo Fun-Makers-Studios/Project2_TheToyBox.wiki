@@ -111,13 +111,23 @@
 
 ***
 
-> []()
+> [Art Style](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#art-style)
 
->>  []()
+> [Character Art](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#character-art)
 
-> []()
+> [Level of Detail](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#level-of-detail)
 
-> []()
+> [Camera](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#camera)
+
+> [Color Palette](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#color-palette)
+
+> [Atmosphere/Environment](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#atmosphereenvironment)
+
+> [User Interface](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#user-interface)
+
+> [Technical Guidelines](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#techincal-guidelines)
+
+> [References](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/wiki/Art-Bible#references)
 
 ***
 
