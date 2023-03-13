@@ -89,9 +89,9 @@ _The Pantheon:_ A gargantuan, overwheling and dimly lit nave full of towering pi
 
 Concept Art
 
-[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/concept1.png | width = 200px ]]
-[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/concept2.png | width 275px ]]
-[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/concept3.png | width = 200px ]]
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/concept1.png | width = 600px ]]
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/concept2.png | width 200px ]]
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/concept3.png | width = 600px ]]
 
 ## User interface
 
