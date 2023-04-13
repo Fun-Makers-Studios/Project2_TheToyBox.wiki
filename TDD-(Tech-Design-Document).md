@@ -39,7 +39,7 @@ Storage | 500 MB
 #### External libraries
 * [SDL2](https://github.com/libsdl-org/SDL/releases/tag/release-2.26.4)
 * [Pugi XML](https://pugixml.org)
-* [Brofiler](https://github.com/bombomby/optick/releases)
+* [OpTick Profiler](https://github.com/bombomby/optick/releases)
 
 #### Assets creation/editing
 * [Adobe Photoshop 2023](https://www.adobe.com/es/products/photoshop.html) (Art)
@@ -48,7 +48,7 @@ Storage | 500 MB
 * [Ableton Live](https://www.ableton.com/en/trial/) (Music and Sound)
 
 #### Profiling
-* [Brofiler](https://www.optickprofiler.com)
+* [OpTick Profiler](https://www.optickprofiler.com)
 
 #### Map Creation
 * [Tiled](https://www.mapeditor.org/download.html)
