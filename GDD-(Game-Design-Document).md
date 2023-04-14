@@ -62,11 +62,11 @@ Going back to the line after this, Imp will find Zero and Sophie and bring them 
 
 **Objectives:** Grab specific items. Fight the angry stall owner. Find Sophie. Get tickets to the circus. Enter the circus
 
-**Enemies:** Angry shopkeeper
+**Enemies:** Park kid, Angry shopkeeper, Little clown
 
 **Items:** Rope
 
-**Characters:** Weird Wizard Man, Imp, Sophie, kids, town’s toys, shopkeeper
+**Characters:** Zero, Weird Wizard Man, Imp, Sophie, park kids, town’s toys, shopkeeper
 
 **Music and SFX:** -
 
@@ -207,9 +207,11 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 
 **Encounter:** At the beginning of the game
 
-**Abilities:** Escaping
+**Abilities:** Escaping (in-battle: flee from most enemies)
 
-**Weapons:** Yo-yo
+**Weapons:** Yo-yo (2-3 base damage)
+
+**Base Hp:** 20
 
 #### Sophie
 **Character name:** Sophie
@@ -220,9 +222,11 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 
 **Encounter:** She’s in the toy shop with Zero and friends, they get separated when sent to the toy world but find each other again in the town (tutorial level)
 
-**Abilities:** Stealing
+**Abilities:** Stealing (in-battle: take and use a random item or coins from an enemy)
 
-**Weapons:** Wooden sword
+**Weapons:** Wooden sword (4 base damage)
+
+**Base Hp:** 15
 
 #### Ashley
 **Character name:** Ashley
@@ -273,7 +277,7 @@ Concept: Rational and easily irritated, he likes whatever it resembles to realit
 
 **Abilities:** Pulling
 
-**Weapons:** TBD
+**Weapons:** Whip
 
  
 #### Weird Wizard Man 
@@ -286,6 +290,57 @@ Encounter: He appears at the very beginning, and then he can be encountered peri
 
  
 ### Enemies
+**Name:** Park kids
+
+**Description:** Some kids in the park that want to play a game but won’t let Sophie join unless she gets a team of her own. They look like rag dolls.
+
+**Encounter:** Town, park, playing with Sophie
+
+**Abilities:** Cry (When on 2-1 hp stops the battle before they can lose)
+
+**Weapons:** Slingshot (1-3 damage)
+
+**Hp:** 15
+
+**Items:** TBD
+
+
+ **Name:** Angry shopkeeper
+
+**Description:** Angry after the player tried to steal from them, you should't take what isn't yours
+
+**Encounter:** Town, market, after Sophie tries to steal
+
+**Abilities:** Keeper (Immune to being stolen from (2 damage if tried))
+
+**Weapons:** Broom (4 damage)
+
+**Hp:** 23
+
+**Items:** TBD
+
+ 
+**Name:** Little clown
+
+**Description:** One of the circus performers, has decided bothering you is really funny.
+
+**Encounter:** Town, plaza and circus entrance
+
+**Abilities:** Surprise   box (used every 2 rounds): at random can do any of 3 things
+
+          Confetti cannon (2 damage to all party)
+
+          Pie (2 damage, unable to move next round)
+
+          Fist (4-5 damage)
+
+**Weapons:** Headbutt (2 damage)
+
+**Hp:** 18
+
+**Items:** TBD
+
+ 
 **Name:** Harlequin box
 
 **Description:** Imp transformed against their will, they have tens of strings in order to control them and is trapped inside a box until it’s winded. No face, just two theater masks they change in the battle. Full harlequin getup.
