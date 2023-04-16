@@ -429,7 +429,7 @@ W:	Welcome traveler, come, come, I don’t bite
 
 W:	oh this, this is- is an adventurer’s dream
 
- A curious thing really, so estrange and fun
+ A curious thing really, so strange and fun
 
   > Where are my friends?
 
@@ -505,6 +505,8 @@ Z:	Wait, that’s not-
 
 **Battle against the kids starts**
 
+
+
   >no
 
 Z:	No Sophie, we need to go find where the others are and try to go back home
@@ -516,6 +518,8 @@ S:	Oh
  See ya!
 
 **(interact with Sophie to get the choice again)**
+
+----
  
 **In the battle against the kids**
 
@@ -570,7 +574,7 @@ S:	Yep…
 
 Z:      You want to go there, don’t you?
 
-S:	He said there’s shiny things!!!
+S:	He said there’s SHINY!!!
 
  
 **In the market**
@@ -603,13 +607,13 @@ I:	Hello my friends, is fantastic to see all of you getting here so quickly
 
  As you all know, today we are having a show in our beloved circus. The greatest and most spectacular one yet
 
- But! That’s not all, as today we’re choosing a couple of lucky onlookers to join us at the show, isn’t that exiting?
+ But! That’s not all, as today we’re choosing a couple of lucky onlookers to join us at the show, isn’t that exciting?
 
- I know, I know, I too hate that so few of you get to join us in this extra special events. But it wouldn’t be so special otherwise now, would it?
+ I know, I know, I too hate that so few of you get to join us in these extra special events. But it wouldn’t be so special otherwise now, would it?
 
  I wish you all the best of luck and don’t forget to get your tickets, I heard we’re about to run out
 
- I hope I see you all later in the show
+ I hope to see you all later in the show
 
 S:	We HAVE to go there
 
@@ -625,7 +629,7 @@ S:      You’re the one that was talking in the plaza! See Zero, they’re talk
 
 I:	You sure do it’s the best around here!
 
- But, anyway, if you don’t mind me asking. Where did you come from? It’s not every day we get new people here
+ But, before that, if you don’t mind me asking. Where did you come from? It’s not every day we get new people here
 
 **(Options -Tell the truth -Lie)**
 
@@ -662,7 +666,7 @@ I:	Well, I’m not quite… sure, anymore, it’s been a long while and being he
 
 (pause)
 
- Anyway. If you want, maybe I can help you with some stuff, surely you have questions
+ Well now, if you want, maybe I can help you with some stuff, surely you have questions
 
 
 **(Options: -Ask about your friends -Ask about getting out -Changes you?)**
@@ -670,7 +674,7 @@ I:	Well, I’m not quite… sure, anymore, it’s been a long while and being he
 
   > ask about your friends
 
-Z:	We weren’t alone, before we got here, we had three friends with us. Do you have any idea, where they could be?
+Z:	We weren’t alone, before we got here, we had three friends with us. Do you have any idea where they could be?
 
 I:	So, they’re not in the circus, I can tell you that for sure.
 
@@ -685,9 +689,9 @@ I:	So, they’re not in the circus, I can tell you that for sure.
 
   > ask about getting out
 
-I:	No clue, take any direction and go straight,
+Z:      You have any idea how to get out if this place
 
- you’ll find a wall eventually and then it goes and goes and never ends
+I:	No clue, take any direction and go straight, you’ll find a wall eventually and then it goes and goes and never ends
 
  Maybe if…
 
@@ -695,6 +699,8 @@ I:	No clue, take any direction and go straight,
 
 
   > changes you?
+
+Z:      Changes you?
 
 I:	huh?
 
@@ -714,7 +720,7 @@ I:	Ah, yeah, no it’s not time, it’d be too… predictable I guess
 
  …
 
- Don’t worry too much about it
+ Don’t worry too much about it, it's not as bad as it sounds
 
  
 ------
@@ -732,7 +738,7 @@ I:      oh, I don’t th-
 
  …
 
- I don’t have tickets with me but if you get some I will make sure you get the *best* seats to see our wonderful show
+ I don’t have tickets with me at the moment dear, but if you get some I will make sure you get the *best* seats to see our wonderful show
 
  I have to go now, duty calls. Until next time
 
