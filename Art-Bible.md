@@ -77,9 +77,13 @@ Pixel Art
 
 ## Angry Shopkeeper
 
+Pixel Art
+
 [[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/AngryShopkeeper_Sprite.png | width = 225px ]]
 
 ## Little Clown
+
+Pixel Art
 
 [[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/Clown_Sprite.png | width = 225px ]]
 
