@@ -15,6 +15,8 @@ Concept Art
 
 Pixel Art
 
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/Zero_Sprite.png | width = 225px ]]
+
 ### Sophie
 
 Concept Art
@@ -22,6 +24,8 @@ Concept Art
 [[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/sophie.png | width = 300px ]]
 
 Pixel Art
+
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/Sophie_Sprite.png | width = 225px ]]
 
 ### Ashley
 
@@ -51,6 +55,8 @@ Concept Art
 
 Pixel Art
 
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/Imp_Sprite.png | width = 225px ]]
+
 ### Weird Wizard Man
 
 Concept Art
@@ -59,7 +65,23 @@ Concept Art
 
 Pixel Art
 
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/Wizard_Sprite.png | width = 225px ]]
+
 [[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/mago%20pixel%20art.png | width = 225px ]]
+
+## Kids
+
+Pixel Art
+
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/Kids_Sprites.png | width = 225px ]]
+
+## Angry Shopkeeper
+
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/AngryShopkeeper_Sprite.png | width = 225px ]]
+
+## Little Clown
+
+[[https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ArtAndAudio/Clown_Sprite.png | width = 225px ]]
 
 ## Level of Detail
 
