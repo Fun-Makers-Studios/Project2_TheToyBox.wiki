@@ -396,21 +396,23 @@ Concept: Rational and easily irritated, he likes whatever it resembles to realit
 
 **Items:** TBD
 
+
+
 ##Script
 
 **Beginning of The Town**
 
 Z:    Wha-?
 
-Where-?
+ Where-?
 
-I was just
+ I was just
 
-…
+ …
 
-huh?
+ huh?
 
-What just happened?
+ What just happened?
 
 ???: Oooh, someone new has come to play
 
@@ -427,7 +429,7 @@ W:	Welcome traveler, come, come, I don’t bite
 
 W:	oh this, this is- is an adventurer’s dream
 
-  	A curious thing really, so estrange and fun
+ A curious thing really, so estrange and fun
 
   > Where are my friends?
 
@@ -449,13 +451,13 @@ Z:	sav- what?
 
 W:	save you the trouble of starting over, we don’t want that, no no
 
-  	Hmm, you look like you should go up to the park
+ Hmm, you look like you should go up to the park
 
 Z:      What are you even-
 
 W:	Who knows, maybe something important is waiting you there
 
-  	Safe travels Zero
+ Safe travels Zero
 
 Z:	How do you-
 
@@ -477,17 +479,17 @@ K1+K3: mhm
 
 S:      I’ll find someone and then you’ll see
 
-  	No-one can beat the warrior princess!!
+ No-one can beat the warrior princess!!
 
 (Sophie notices Zero)
 
 S:	Zero!
 
-  	Zero, Zero, Zero, Zero, can you pleeeeease come play this game with me
+ Zero, Zero, Zero, Zero, can you pleeeeease come play this game with me
 
-  	Those kids are being mean, they won’t split so they’re just all going against me and it’s not FAIR
+ Those kids are being mean, they won’t split so they’re just all going against me and it’s not FAIR
 
-  	So, play
+ So, play
 
 **(Options -Yes -No)**
 
@@ -508,9 +510,9 @@ Z:	No Sophie, we need to go find where the others are and try to go back home
 
 S:	Oh
 
-  	Well, you do that and I’ll keep playing here,
+ Well, you do that and I’ll keep playing here,
 
-See ya!
+ See ya!
 
 **(interact with Sophie to get the choice again)**
  
@@ -550,7 +552,7 @@ W:	Oh, wonderful (explanation of the battle system)
 
 K:	Wah, this isn’t fun anymore, I want my mom
 
-	WAAAAH
+ WAAAAH
 
 **Battle ends**
 
@@ -560,7 +562,7 @@ Z:	They’re just cowards, don’t worry too much about them Sophie
 
 W:      Well, you adventurers are probably tired after that fight.
 
-  	You should go to the market, they’re sure to give you something, so many shiny things hehehehe *disappears*
+ You should go to the market, they’re sure to give you something, so many shiny things hehehehe *disappears*
 
 Z:	That was weird
 
@@ -599,15 +601,15 @@ S:	Someone’s at the plaza. Let’s go see!
 
 I:	Hello my friends, is fantastic to see all of you getting here so quickly
 
-  	As you all know, today we are having a show in our beloved circus. The greatest and most spectacular one yet
+ As you all know, today we are having a show in our beloved circus. The greatest and most spectacular one yet
 
-  	But! That’s not all, as today we’re choosing a couple of lucky onlookers to join us at the show, isn’t that exiting?
+ But! That’s not all, as today we’re choosing a couple of lucky onlookers to join us at the show, isn’t that exiting?
 
-  	I know, I know, I too hate that so few of you get to join us in this extra special events. But it wouldn’t be so special otherwise now, would it?
+ I know, I know, I too hate that so few of you get to join us in this extra special events. But it wouldn’t be so special otherwise now, would it?
 
-  	I wish you all the best of luck and don’t forget to get your tickets, I heard we’re about to run out
+ I wish you all the best of luck and don’t forget to get your tickets, I heard we’re about to run out
 
-  	I hope I see you all later in the show
+ I hope I see you all later in the show
 
 S:	We HAVE to go there
 
@@ -623,7 +625,7 @@ S:      You’re the one that was talking in the plaza! See Zero, they’re talk
 
 I:	You sure do it’s the best around here!
 
-  	But, anyway, if you don’t mind me asking. Where did you come from? It’s not every day we get new people here
+ But, anyway, if you don’t mind me asking. Where did you come from? It’s not every day we get new people here
 
 **(Options -Tell the truth -Lie)**
 
@@ -641,7 +643,7 @@ S:	Yeah, we bite! Grrr
 
 I:	*chuckles* sure, sure
 
-  	You’re definitely from outside… out of the Toy Box that is
+ You’re definitely from outside… out of the Toy Box that is
 
 Z:	I- We- no
 
@@ -654,13 +656,13 @@ S:	Wait, you’re not a toy?
 
 I:	Well, I’m not quite… sure, anymore, it’s been a long while and being here… it changes you.
   	
-  	…
+ …
 
-  	But, yes, I came from the real world too
+ But, yes, I came from the real world too
 
 (pause)
 
-  	Anyway. If you want, maybe I can help you with some stuff, surely you have questions
+ Anyway. If you want, maybe I can help you with some stuff, surely you have questions
 
 
 **(Options: -Ask about your friends -Ask about getting out -Changes you?)**
@@ -672,24 +674,24 @@ Z:	We weren’t alone, before we got here, we had three friends with us. Do you 
 
 I:	So, they’re not in the circus, I can tell you that for sure.
 
-  	I’ve heard some rumors, about how the Toy Box is much, much bigger than what I know of it
+ I’ve heard some rumors, about how the Toy Box is much, much bigger than what I know of it
 
-  	Other… sections of the world and ways to get there. That wizard talks about them sometimes, portals or something similar
+ Other… sections of the world and ways to get there. That wizard talks about them sometimes, portals or something similar
 
-  	I’ve never seen one, so it could only be...
+ I’ve never seen one, so it could only be...
 
-  	Never mind
+ Never mind
 
 
   > ask about getting out
 
 I:	No clue, take any direction and go straight,
 
-  	you’ll find a wall eventually and then it goes and goes and never ends
+ you’ll find a wall eventually and then it goes and goes and never ends
 
-  	Maybe if…
+ Maybe if…
 
-  	No
+ No
 
 
   > changes you?
@@ -700,19 +702,19 @@ Z:	You said being here changes you. Is it like, an amount of time or… what did
 
 I:	Ah, yeah, no it’s not time, it’d be too… predictable I guess
 
-  	No, sometimes, things happen.
+ No, sometimes, things happen.
 
-  	You take something,
+ You take something,
 
-  	you make a deal,
+ you make a deal,
 
-  	you die
+ you die
 
-  	You can come back from those but, you’re not the same
+ You can come back from those but, you’re not the same
 
-  	…
+ …
 
-  	Don’t worry too much about it
+ Don’t worry too much about it
 
  
 ------
@@ -724,14 +726,15 @@ S:	So, about those tickets?
 
 I:      oh, I don’t th-
 
-  	I don-
+ I don-
 
-  	I-
+ I-
 
-  	…
+ …
 
-  	I don’t have tickets with me but if you get some I will make sure you get the *best* seats to see our wonderful show
-  	I have to go now, duty calls. Until next time
+ I don’t have tickets with me but if you get some I will make sure you get the *best* seats to see our wonderful show
+
+ I have to go now, duty calls. Until next time
 
 (Imp leaves)
 
