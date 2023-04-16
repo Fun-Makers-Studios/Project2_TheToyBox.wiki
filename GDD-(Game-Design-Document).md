@@ -502,7 +502,7 @@ S:	Yay! Just one win and then we go find everyone else!
 Z:	Wait, that’s not-
 
 
-**Battle start**
+**Battle against the kids starts**
 
   >no
 
@@ -580,7 +580,7 @@ Z:	Let’s get some stuff
 
 A:	Hey, you there. You can’t just take that
 
-**Battle starts**
+**Angry Shopkeeper battle starts**
  
 **After the battle**
 
@@ -742,7 +742,8 @@ Z:	That was… something
 S:	What are you waiting for, let’s get those tickets!!!
 
  
-**Battle can start at random after the one with the kids when walking**
+
+**Battle against the little clown can start at random after the one with the kids when walking**
 
 Z:	What?
 
