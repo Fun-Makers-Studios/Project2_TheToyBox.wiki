@@ -435,10 +435,11 @@ W:	oh this, this is- is an adventurer’s dream
 
 W:	Friends, oh well if you look for them, surely, they’ll be somewhere, hehehe. Just have to wait and see
 
-  	I’m sure they’re having a nice time wherever they are
+I’m sure they’re having a nice time wherever they are
+
   > Who are you?
 
-W:	me? Nobody important, just… a friendly face for travelers all around
+W:	me? Nobody important, just… a friendly face for travelers all around here
 
 ----
 
