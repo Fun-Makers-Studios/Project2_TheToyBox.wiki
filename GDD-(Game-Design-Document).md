@@ -51,14 +51,19 @@ Introduction level
 
 Tutorial. The first place the player finds after entering the Toy Box
 
-**Description:** The level starts in the entrance of the town, trees on one side and houses with closed doors on the other, Sophie isn’t with Zero so they go forward to look for her. They find the Weird Wizard Man who saves the game, when asked about where the rest of the group is he tells Zero to explore the town and disappears. 
+**Description:** The level starts in the entrance of the town, in the bottom left, trees on one side and houses with closed doors on the other, Zero is confused about what happened. They find the Weird Wizard who saves the game, when asked any question he gives a vague answer, he tells Zero to go to the park and disappears. 
 
-If the player goes to the market, they’ll find the wizard that tells them to get what they want from the stalls. This triggers a fight with an angry shopkeeper for stealing while the wizard explains how fighting works. The player will be banned for shopping in the market, and going there starts a fight until the player gives a specific item to the stall owner in the entrance. 
-If the player goes into the town to the plaza, they’ll see a group of dolls gathered there watching someone do publicity for the circus. After the person finishes the speech, who looks slightly less toy-like than the rest of the people in the town, goes to the player to introduce themselves and reveals their name. Imp says to the player that they should try to get tickets for the circus and that Imp will make sure they get the best seats. After this, they go away to the entrance of the circus. 
+Going to the park, the player finds Sophie and three kids. Zero and Sophie fight the kids, the wizard appears to give the player a tutorial and after the battle, Sophie joins the party.
 
-If the player goes to the circus entrance, they will find a line of toys from the town who all have tickets and a ticket stall that says sold out.
-To the left of the plaza, the player will find Sophie playing Hide and Seek with a group of kids. The player will have to join as a seeker for a game to get Sophie to join the party. With Sophie, the player will be able to get tickets as she steals them from someone in the line. 
+If the player goes to the market after getting Sophie and tries to get something from a stall, Sophie will try to steal something. This triggers a fight with an angry shopkeeper for stealing. The player will be banned from shopping in the market, and going there starts a fight until they give a specific item to the stall owner at the entrance. 
+
+After that, going back into the town to the plaza, they’ll see a group of dolls gathered there watching someone do publicity for the circus. After the person finishes the speech, who looks slightly less toy-like than the rest of the people in the town, they go to the player to introduce themselves. Imp talks to the siblings and answers a couple of questions as they can, but saying too much makes them go back to their show persona and tells the siblings to get tickets and find them, they’ll give them special seats. After this, they go away to the entrance of the circus. 
+
+If the player goes to the circus entrance, they will find a line of toys from the town who all have tickets and a ticket stall that says sold out. Sophie steals someone’s ticket.
+
 Going back to the line after this, Imp will find Zero and Sophie and bring them to the front of the line and into the circus.
+
+
 
 **Objectives:** Grab specific items. Fight the angry stall owner. Find Sophie. Get tickets to the circus. Enter the circus
 
@@ -562,20 +567,7 @@ K:	Wah, this isn’t fun anymore, I want my mom
 
 S:	Really, they just go, like that. That’s no fun
 
-Z:	They’re just cowards, don’t worry too much about them Sophie
-
-W:      Well, you adventurers are probably tired after that fight.
-
- You should go to the market, they’re sure to give you something, so many shiny things hehehehe *disappears*
-
-Z:	That was weird
-
-S:	Yep…
-
-Z:      You want to go there, don’t you?
-
-S:	He said there’s SHINY!!!
-
+Z:	They’re just cowards, don’t worry too much about them Sophie. Let's go
  
 **In the market**
 
