@@ -203,6 +203,10 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 
 **Description:** Curly haired brunette boy with a green cap, a purple jacket, a green and black striped shirt, jeans and sneakers.
 
+**Image:**
+
+![Zero_Sprite](https://user-images.githubusercontent.com/99729800/232294423-cd6320b7-8371-4c06-8018-5785bab4d632.png)
+
 **Concept:** Very chill, usually goes with the flow. Cares a lot about their friends and little sister. The player character
 
 **Encounter:** At the beginning of the game
@@ -217,6 +221,10 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 **Character name:** Sophie
 
 **Description:** Little blond human girl who wears a broken pink dress dirty of sand and mud and a wooden sword in hand. She is younger than the rest of the characters
+
+**Image:**
+
+![Sophie_Sprite](https://user-images.githubusercontent.com/99729800/232294512-73460bd0-1622-41c1-a5a9-eba58cab518b.png)
 
 **Concept:** Energetic and imaginative. She loves playing pretend and will come up with stories about absolutely anything and might put herself in any role in these games. Zero’s little sister, she’ll often end up hanging out with her older sibling and their friends when their parents are at work. She’s the first person to join the party, after a game of hide and seek.
 
@@ -271,6 +279,10 @@ Concept: Rational and easily irritated, he likes whatever it resembles to realit
 
 **Description:** Originally a human but now part toy, dressed like a harlequin. Gets more toy elements and more strings every time they appear (clown make-up, change of proportions, constant smile). After joining the party they go back to how they were at the first meeting, some of the strings still hanging from their wrists
 
+**Image:**
+
+![Imp_Sprite](https://user-images.githubusercontent.com/99729800/232294664-a91d77ea-e4a3-4fad-bf82-0045d03eb13a.png)
+
 **Concept:** A showman, a flirt and incredibly lonely; Imp has been in the Toy Box for a few years by the time the player shows up and is very excited about the possibility of other humans to talk to (even if they are not quite human anymore). Imp joined the circus because they wanted to be on stage and when they figured out what was going on behind the scenes they were already too tangled up to get out on their own. They’ll try to get Zero and Sophi out before they get tangled up too but, since that’s not what the leader wants, Imp ends up with more strings that control them and slowly loses themselves to the circus hivemind until they transform into Harlequin box and the player either helps them cut their strings or kills them. 
 
 **Encounter:** They first appear in the town, subtly trying to tell you that there is something wrong in the circus while also inviting you in. Imp appears in every level after that and is the mid boss for the circus zone at the end of Circus lv.2. They can be brought into your party after the fight.
@@ -285,14 +297,23 @@ Concept: Rational and easily irritated, he likes whatever it resembles to realit
 
 **Description:** His appearance does not match any of the 4 world aesthetics. He is an old unkempt man with a bushy gray beard, wizard hat, colored nose, bathrobe, tie, casio watch and slippers.
 
+**Image:**
+
+![Wizard_Sprite](https://user-images.githubusercontent.com/99729800/232294774-14328d18-9c67-44d6-9625-a8736a2a0b7a.png)
+
 **Concept:** An erratic and joyful individual found since the very beginning, that acts somewhat as a guide for the characters, but with vague and sometimes purposefully misleading instructions. Very chaotic and quippy, but with something off about him. 
-Encounter: He appears at the very beginning, and then he can be encountered periodically, as talking to him is the only way to save the game, and he can be asked for help whenever the characters are stuck.
+
+**Encounter:** He appears at the very beginning, and then he can be encountered periodically, as talking to him is the only way to save the game, and he can be asked for help whenever the characters are stuck.
 
  
 ### Enemies
 **Name:** Park kids
 
 **Description:** Some kids in the park that want to play a game but won’t let Sophie join unless she gets a team of her own. They look like rag dolls.
+
+**Image:**
+
+![Kids_Sprites](https://user-images.githubusercontent.com/99729800/232294837-084b7232-928f-4d51-affd-ef23b4104048.png)
 
 **Encounter:** Town, park, playing with Sophie
 
@@ -309,6 +330,10 @@ Encounter: He appears at the very beginning, and then he can be encountered peri
 
 **Description:** Angry after the player tried to steal from them, you should't take what isn't yours
 
+**Image:**
+
+![AngryShopkeeper_Sprite](https://user-images.githubusercontent.com/99729800/232294912-dbfa1836-1f6f-49d0-bd10-1c8aba07516f.png)
+
 **Encounter:** Town, market, after Sophie tries to steal
 
 **Abilities:** Keeper (Immune to being stolen from (2 damage if tried))
@@ -323,6 +348,10 @@ Encounter: He appears at the very beginning, and then he can be encountered peri
 **Name:** Little clown
 
 **Description:** One of the circus performers, has decided bothering you is really funny.
+
+**Image:**
+
+![Clown_Sprite](https://user-images.githubusercontent.com/99729800/232294997-c713afd9-91f4-4407-9e7d-b72366262633.png)
 
 **Encounter:** Town, plaza and circus entrance
 
