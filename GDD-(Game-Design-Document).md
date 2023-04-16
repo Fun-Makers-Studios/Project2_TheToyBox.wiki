@@ -526,7 +526,6 @@ S:      Wizard man!
 
 Z:	You know this guy?
 
-
 S:	Yeah! He told me to wait at the park cause you were gonna come looking for me
 
 Z:	Huh
@@ -537,9 +536,9 @@ W:	Well then, do the great heroes need a tutorial now
 
   >no:
 
-W:	Oh, braving it on your own, *some of these kids I swear*
+W:	Oh, braving it on your own, uhuhuhu
 
-  	Good luck on the battlefield (disappears)
+ Good luck on the battlefield (disappears)
 
   >yes:
 
