@@ -355,7 +355,7 @@ Concept: Rational and easily irritated, he likes whatever it resembles to realit
 
 **Encounter:** Town, plaza and circus entrance
 
-**Abilities:** Surprise   box (used every 2 rounds): at random can do any of 3 things
+**Abilities:** Surprise box (used every 2 rounds): at random can do any of 3 things
 
           Confetti cannon (2 damage to all party)
 
@@ -395,6 +395,356 @@ Concept: Rational and easily irritated, he likes whatever it resembles to realit
 **Weapons:** TBD
 
 **Items:** TBD
+
+##Script
+
+**Beginning of The Town**
+
+Z:    Wha-?
+
+Where-?
+
+I was just
+
+…
+
+huh?
+
+What just happened?
+
+???: Oooh, someone new has come to play
+
+
+**(Player goes forwards and finds W, interaction)**
+
+Z:    What?
+
+W:	Welcome traveler, come, come, I don’t bite
+
+**(Options: -What is this place? -Where are my friends? -Who are you?)**
+
+  > What is this place?
+
+W:	oh this, this is- is an adventurer’s dream
+
+  	A curious thing really, so estrange and fun
+
+  > Where are my friends?
+
+W:	Friends, oh well if you look for them, surely, they’ll be somewhere, hehehe. Just have to wait and see
+
+  	I’m sure they’re having a nice time wherever they are
+  > Who are you?
+
+W:	me? Nobody important, just… a friendly face for travelers all around
+
+----
+
+
+Z:	I need to go
+
+W:	hey, HEY, not so fast. You haven’t even saved yet
+
+Z:	sav- what?
+
+W:	save you the trouble of starting over, we don’t want that, no no
+
+  	Hmm, you look like you should go up to the park
+
+Z:      What are you even-
+
+W:	Who knows, maybe something important is waiting you there
+
+  	Safe travels Zero
+
+Z:	How do you-
+
+**(Wizard disappears)**
+
+Z:	… weird old man
+ 
+**Entering the park**
+
+S:     But that’s not fair! It’s three against one! One of you has to join my team!
+
+K1:    No, we don’t
+
+K3:    It’s in the rules!
+
+K2:    It doesn’t matter how many people are in each team just that it’s less than the number of fingers,
+
+K1+K3: mhm
+
+S:      I’ll find someone and then you’ll see
+
+  	No-one can beat the warrior princess!!
+
+(Sophie notices Zero)
+
+S:	Zero!
+
+  	Zero, Zero, Zero, Zero, can you pleeeeease come play this game with me
+
+  	Those kids are being mean, they won’t split so they’re just all going against me and it’s not FAIR
+
+  	So, play
+
+**(Options -Yes -No)**
+
+  >yes
+
+Z:    Oook, but just one round and we go find everyone else
+
+S:	Yay! Just one win and then we go find everyone else!
+
+Z:	Wait, that’s not-
+
+
+**Battle start**
+
+  >no
+
+Z:	No Sophie, we need to go find where the others are and try to go back home
+
+S:	Oh
+
+  	Well, you do that and I’ll keep playing here,
+
+See ya!
+
+**(interact with Sophie to get the choice again)**
+ 
+**In the battle against the kids**
+
+Z:      What are we even supposed to be doing?
+
+W:	Oooh, do our adventurers need some help?
+
+S:      Wizard man!
+
+Z:	You know this guy?
+
+
+S:	Yeah! He told me to wait at the park cause you were gonna come looking for me
+
+Z:	Huh
+
+W:	Well then, do the great heroes need a tutorial now
+
+**(Option -Yes -No)**
+
+  >no:
+
+W:	Oh, braving it on your own, *some of these kids I swear*
+
+  	Good luck on the battlefield (disappears)
+
+  >yes:
+
+W:	Oh, wonderful (explanation of the battle system)
+
+------
+
+
+**(One of the kids is low on health)**
+
+K:	Wah, this isn’t fun anymore, I want my mom
+
+	WAAAAH
+
+**Battle ends**
+
+S:	Really, they just go, like that. That’s no fun
+
+Z:	They’re just cowards, don’t worry too much about them Sophie
+
+W:      Well, you adventurers are probably tired after that fight.
+
+  	You should go to the market, they’re sure to give you something, so many shiny things hehehehe *disappears*
+
+Z:	That was weird
+
+S:	Yep…
+
+Z:      You want to go there, don’t you?
+
+S:	He said there’s shiny things!!!
+
+ 
+**In the market**
+
+**Interaction with a stall**
+
+Z:	Let’s get some stuff
+
+A:	Hey, you there. You can’t just take that
+
+**Battle starts**
+ 
+**After the battle**
+
+A: Bah, get out of here. And don’t come back until you can replace what you stole!
+
+**After getting out of the market**
+
+Z:	Well, that went great...
+
+?:      Attention everyone! I have a great announcement for you today!
+
+Z:      What-?
+
+S:	Someone’s at the plaza. Let’s go see!
+
+**Go to the plaza, interact with the crowd**
+
+I:	Hello my friends, is fantastic to see all of you getting here so quickly
+
+  	As you all know, today we are having a show in our beloved circus. The greatest and most spectacular one yet
+
+  	But! That’s not all, as today we’re choosing a couple of lucky onlookers to join us at the show, isn’t that exiting?
+
+  	I know, I know, I too hate that so few of you get to join us in this extra special events. But it wouldn’t be so special otherwise now, would it?
+
+  	I wish you all the best of luck and don’t forget to get your tickets, I heard we’re about to run out
+
+  	I hope I see you all later in the show
+
+S:	We HAVE to go there
+
+Z:	I don’t know, we should be looking for the others now
+
+S:	Please, please, pleaaaase! It’ll be so much fun!
+
+Z:	I-
+
+I:	Well, you two look new here
+
+S:      You’re the one that was talking in the plaza! See Zero, they’re talking to us, now we HAVE to go to the show
+
+I:	You sure do it’s the best around here!
+
+  	But, anyway, if you don’t mind me asking. Where did you come from? It’s not every day we get new people here
+
+**(Options -Tell the truth -Lie)**
+
+  >Truth
+
+Z:	We’re from the real world, outside of the box
+
+I:	So, I *was* right, You’re human too
+
+  >Lie
+
+Z:	Oh just, you know, around. From outside, the forest and stuff
+
+S:	Yeah, we bite! Grrr
+
+I:	*chuckles* sure, sure
+
+  	You’re definitely from outside… out of the Toy Box that is
+
+Z:	I- We- no
+
+I:	Don’t worry, I won’t tell. We humans should look out for each other in here
+
+-----
+
+
+S:	Wait, you’re not a toy?
+
+I:	Well, I’m not quite… sure, anymore, it’s been a long while and being here… it changes you.
+  	
+  	…
+
+  	But, yes, I came from the real world too
+
+(pause)
+
+  	Anyway. If you want, maybe I can help you with some stuff, surely you have questions
+
+
+**(Options: -Ask about your friends -Ask about getting out -Changes you?)**
+
+
+  > ask about your friends
+
+Z:	We weren’t alone, before we got here, we had three friends with us. Do you have any idea, where they could be?
+
+I:	So, they’re not in the circus, I can tell you that for sure.
+
+  	I’ve heard some rumors, about how the Toy Box is much, much bigger than what I know of it
+
+  	Other… sections of the world and ways to get there. That wizard talks about them sometimes, portals or something similar
+
+  	I’ve never seen one, so it could only be...
+
+  	Never mind
+
+
+  > ask about getting out
+
+I:	No clue, take any direction and go straight,
+
+  	you’ll find a wall eventually and then it goes and goes and never ends
+
+  	Maybe if…
+
+  	No
+
+
+  > changes you?
+
+I:	huh?
+
+Z:	You said being here changes you. Is it like, an amount of time or… what did you mean by that?
+
+I:	Ah, yeah, no it’s not time, it’d be too… predictable I guess
+
+  	No, sometimes, things happen.
+
+  	You take something,
+
+  	you make a deal,
+
+  	you die
+
+  	You can come back from those but, you’re not the same
+
+  	…
+
+  	Don’t worry too much about it
+
+ 
+------
+
+
+: 	…
+
+S:	So, about those tickets?
+
+I:      oh, I don’t th-
+
+  	I don-
+
+  	I-
+
+  	…
+
+  	I don’t have tickets with me but if you get some I will make sure you get the *best* seats to see our wonderful show
+  	I have to go now, duty calls. Until next time
+
+(Imp leaves)
+
+Z:	That was… something
+
+S:	What are you waiting for, let’s get those tickets!!!
+
+ 
+**Battle can start at random after the one with the kids when walking**
+
+Z:	What?
+
+S:	Who are you?
 
 ***
 
