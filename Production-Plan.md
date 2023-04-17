@@ -32,7 +32,7 @@ As a result, we have a total of three milestones: the Vertical Slice, the Alpha,
 
 ### Sprints
 
-Sprints are organized over one week period of time. Each of them starts on Monday and finishes on Sunday. Everything that is planned to do during the sprint is specified. Once the sprint is done, a meeting will take place and a recap will be done. This way we can discuss how the sprint went and solve some potential problems found as well as re-adjust time and tasks and plan the next sprint.
+Sprints are organized over one/two week(s) period of time. Each of them starts on Monday and finishes on Sunday. Everything that is planned to do during the sprint is specified. Once the sprint is done, a meeting will take place and a recap will be done. This way we can discuss how the sprint went and solve some potential problems found as well as re-adjust time and tasks and plan the next sprint.
 
 ![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Sprints_17.04.2023.png?raw=true)
 
