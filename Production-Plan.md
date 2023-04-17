@@ -24,9 +24,9 @@ For the production of _The Toy Box_, we decided to organize our project into Mil
 
 As a result, we have a total of three milestones: the Vertical Slice, the Alpha, and the Gold. The total estimated work time for the final release is about 14 weeks. In the following table, for each milestone, all implemented features in the game will be noted down in the corresponding department.
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Milestones_Table.png?raw=true)
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Milestones_17.04.2023.png?raw=true)
 
-`Milestones Table as of 12/03/2023`
+`Milestones Table as of 17/04/2023`
 
 > Check [milestones table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
@@ -34,9 +34,9 @@ As a result, we have a total of three milestones: the Vertical Slice, the Alpha,
 
 Sprints are organized over one week period of time. Each of them starts on Monday and finishes on Sunday. Everything that is planned to do during the sprint is specified. Once the sprint is done, a meeting will take place and a recap will be done. This way we can discuss how the sprint went and solve some potential problems found as well as re-adjust time and tasks and plan the next sprint.
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Sprints_Table.png?raw=true)
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Sprints_17.04.2023.png?raw=true)
 
-`Sprints Table as of 12/03/2023`
+`Sprints Table as of 17/04/2023`
 
 > Check [sprints table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
@@ -44,11 +44,11 @@ Sprints are organized over one week period of time. Each of them starts on Monda
 
 ## Gantt Diagram
 
-Once a new task has to be done, we prepared a Gantt Diagram to know the start date, the estimated finish date, the team member(s) in charge of, and its status.
+Once a new task has to be done, we prepared a Gantt Diagram to know the start date, the estimated finish date, the team member(s) in charge of it, and its status.
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Gantt_Diagram.png?raw=true)
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/GanttDiagram_17.04.2023.png?raw=true)
 
-`Gantt Diagram as of 12/03/2023`
+`Gantt Diagram as of 17/04/2023`
 
 > Check [Gantt diagram](https://docs.google.com/spreadsheets/d/1ngF5qFP-6eArYrPfQ4tuua5FkfElzZRwzO3MflL8Xmw/edit?usp=sharing) for further updates.
 
@@ -86,7 +86,7 @@ And last but not least, we would have to pay to register our video game (softwar
 
 Apart from all the previous budgets, we would reserve a **fund of 4.000€** for some potential issues that we could encounter during the development. These costs would cover material maintenance, outsourcing of experts in some unknown areas, etc.
 
-> All in all, taking everything into account, the final budget for the development process of _The Toy Box_ video game would be of **42.060,97€**.
+> All in all, taking everything into account, the final budget for the development process of _The Toy Box_ video game would be **42.060,97€**.
 
 ***
 
