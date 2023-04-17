@@ -47,7 +47,7 @@ Introduction level
 
 
 ### The town
-![town](https://user-images.githubusercontent.com/99959289/224575576-ef85af4b-8eb6-41a4-bff7-899ca7c7c75b.jpg)
+![imagen](https://user-images.githubusercontent.com/99729800/232592566-360c537d-d001-4ff0-ad46-a940454f38e9.png)
 
 Tutorial. The first place the player finds after entering the Toy Box
 
