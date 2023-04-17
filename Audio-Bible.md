@@ -3,11 +3,13 @@
 ## Music
 
 ### Style
-All the tracks and sound effects resemble sounds that you can hear when playing in toys or instruments that can be easily played by kids, such as toy pianos, music boxes, triangles, xylophones, carillons and so on. The main reason for this is to resemble what would be a world ruled by living toys, and each part of the story will have different tracks to show the transition between parts and which toys can be seen in each place. Because of this, the tracks in the start of the game will have different styles that the next areas ruled by other toys.
+All the tracks and sound effects resemble sounds that you can hear when playing in toys or instruments that can be easily played by kids, such as toy pianos, music boxes, triangles, xylophones, carillons and so on. The main reason for this is to resemble what would be a world ruled by living toys, and each part of the story will have different tracks to show the transition between parts and which toys can be seen in each place. Because of this, the tracks in the start of the game will have different styles than the next areas ruled by other toys.
 
-For each area, different instruments appear in each track, depending in the plot of each area and its habitants and the features of it. Only tracks that can be heard in areas ruled by humans (the Toy Store and battle combats) or that different types of toys appear will have characteristic styles, using instruments no matter where the area where the party.
+For each area, different instruments appear in each track, depending on the plot of each area and its habitants and the features of it. Only tracks that can be heard in areas ruled by humans (the Toy Store and battle combats) or that different types of toys appear will have characteristic styles, using instruments no matter where the area where the party.
 
 Which instruments appear and play in each track will be determined by the storyline too. Some relevant characters will have a determined instrument for each of them, and the appearance of one of them in the track will represent whether if the character will have a relevant role in that scene or not.
+
+Each area will have one or more bosses. Each boss will have a leitmotiv, that will appear in the tracks of the same zone, increasing the importance of the leitmotiv in the track or not depending on whether if the party is near the boss or not. 
 
 ### Tracks
 For now, the project contains three different tracks: Menu, Town and Battle. All this tracks can be heard in loop in different scenes of the .
@@ -33,11 +35,17 @@ Click here to hear the track.
 
 
 #### Town
-This track is the first one with a characteristic style, as it is the first one that appears in a zone ruled by toys. As the first area is ruled by Muppets, the first area is played by different instruments that can be seen in an orchestra. The first tracks are played by stringed instruments (violin, viola, and cello), as one of the features that appear in the art, specially in Town, is that all the puppets are ruled by strings. As the story progresses, stringed instruments will continue to appear in the tracks, but as brass instruments will be added (horns, trumpets, and trombones) will be added, to represent the entrance and the progression of the party in the circus.
+This track is the first one with a characteristic style, as it is the first one that appears in a zone ruled by toys. As the first area is ruled by Muppets, the first area is played by different instruments that can be seen in an orchestra. The first tracks are played by stringed instruments (Violins, Violas, and Cellos), as one of the features that appear in the art, specially in Town, is that all the puppets are ruled by strings. As the story progresses, stringed instruments will continue to appear in the tracks, but as brass instruments will be added (horns, trumpets, and trombones) will be added, to represent the entrance and the progression of the party in the circus.
 
-This track only features stringed instruments, as it is the first one of the Muppet area.
+This track only features stringed instruments, as it is the first one of the Muppet area. It is played by Violins, Violas, and Cellos using Pizzicato and Arco during all the track. It can be heard for the first time the leitmotiv of the Puppet Master (Re Fa# Fa Sol), but as the party is not near it, it is not evident to the hearing, as it complements the melody rather than do a solo.
+
+Click here to hear the track.
+
 
 ## Sound Effects
+Sound effects are more electronic than the tracks, as it does not require a melody for them but short, recognizable sounds to give feedback to the player to what is happening on screen. Because of this, we used sounds that resembled toys, but that could sound more electronic than other melodic instruments used in the tracks, so it could create the effect of pressing a button of a robot toy and help the player recognize the sounds of the UI than the ones that could sound in the tracks.
+
+Click here to see the list of Sound Effects.
 
 
 ***
