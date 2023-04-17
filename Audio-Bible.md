@@ -23,7 +23,7 @@ As mentioned before, each part adds a new instrument or instruments, and each re
 
 The only part when only one instrument can be heard is between each part, where only the vibraphone can be heard. This represents Zero, the character that played by the player, to show that the one who controls the narrative and continues the story is him rather than the other characters. However, the instruments that represent Zero and the player are different, and will be further explained in the track "Battle".
 
-Click here to hear the track.
+[Click here to see the track.](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/Art_Music/TheToyBox_Template/Output/Assets/Audio/Music/menu.ogg)
 
 
 #### Battle
@@ -31,21 +31,20 @@ The track features only two instruments: a Vibraphone and an Electric Piano. As 
 
 To show who is really controlling the combats, the track is mainly consisted by the melody played by the Electric Piano, with appearances of the Vibraphone at the start and in the end of the track. This is translated as the player has more control than the characters, and is who decides what to do and what the other characters will do. However, the one who executes each action and starts and ends the combat is Zero, and because of this the instrument that represents him appears at the start and at the end of the track.
 
-Click here to hear the track.
-
+[Click here to see the track.](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/Art_Music/TheToyBox_Template/Output/Assets/Audio/Music/Battle.ogg)
 
 #### Town
 This track is the first one with a characteristic style, as it is the first one that appears in a zone ruled by toys. As the first area is ruled by Muppets, the first area is played by different instruments that can be seen in an orchestra. The first tracks are played by stringed instruments (Violins, Violas, and Cellos), as one of the features that appear in the art, specially in Town, is that all the puppets are ruled by strings. As the story progresses, stringed instruments will continue to appear in the tracks, but as brass instruments will be added (horns, trumpets, and trombones) will be added, to represent the entrance and the progression of the party in the circus.
 
 This track only features stringed instruments, as it is the first one of the Muppet area. It is played by Violins, Violas, and Cellos using Pizzicato and Arco during all the track. It can be heard for the first time the leitmotiv of the Puppet Master (Re Fa# Fa Sol), but as the party is not near it, it is not evident to the hearing, as it complements the melody rather than do a solo.
 
-Click here to hear the track.
+[Click here to see the track.](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/Art_Music/TheToyBox_Template/Output/Assets/Audio/Music/town.ogg)
 
 
 ## Sound Effects
 Sound effects are more electronic than the tracks, as it does not require a melody for them but short, recognizable sounds to give feedback to the player to what is happening on screen. Because of this, we used sounds that resembled toys, but that could sound more electronic than other melodic instruments used in the tracks, so it could create the effect of pressing a button of a robot toy and help the player recognize the sounds of the UI than the ones that could sound in the tracks.
 
-Click here to see the list of Sound Effects.
+[Click here to see the list of Sound Effects.](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/tree/main/TheToyBox_Template/Output/Assets/Audio/Fx)
 
 
 ***
