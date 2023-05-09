@@ -40,6 +40,13 @@ This track only features stringed instruments, as it is the first one of the Mup
 
 [Click here to see the track.](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/Art_Music/TheToyBox_Template/Output/Assets/Audio/Music/town.ogg)
 
+#### Dungeons
+Inspired in:
+- "Circus - Theme Song"
+- "Main titles", from the film "Beetlejuice"
+- "Carnival Night Zone", from the videogame "Sonic 3"
+- "The Meat Juice", from the videogame "Psychonauts"
+- "THE WORLD REVOLVING", from the videogame "Deltarune
 
 ## Sound Effects
 Sound effects are more electronic than the tracks, as it does not require a melody for them but short, recognizable sounds to give feedback to the player to what is happening on screen. Because of this, we used sounds that resembled toys, but that could sound more electronic than other melodic instruments used in the tracks, so it could create the effect of pressing a button of a robot toy and help the player recognize the sounds of the UI than the ones that could sound in the tracks.
