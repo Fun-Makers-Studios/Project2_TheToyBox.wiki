@@ -132,56 +132,6 @@ The player pushes the box and there is a ladder to the next zone.
 **Reference to BGM y SFX:** -
 
 
-### Circus (floor 3)
-![floor3](https://user-images.githubusercontent.com/99959289/224575526-a22fe274-7b51-4715-86f8-05cd573eff3d.jpg)
-
-World 1, level 3. After the fight against Harlequin Box
-
-**Description:** In this level the cult factor of the circus is on full show, hands, eyes and every enemy is wearing some kind of robes.
-
-In the first room there’s a pulley system connecting to a machine, the player has to fix it using the gears that are found in the floor and connecting everything up, if the player has Imp in their party, they can fix the last part which is a missing rope in the pulleys part, if not, the player has to buy the rope from a stall at the market in the town.
-
-After opening the door there is a maze, a text that clues that there are 6 buttons inside that the party needs to push in order to progress, the wizard is beside the door of the maze in order to save and says that as long as the lights are on, everything will be fine, Zero questions what that means, Imp (if in the party) says it makes sense to them but isn’t sure why.
-
-The last room of the level has a box that has to be pulled from both sides at the same time and below it there is a vent, using a screwdriver that is hidden in the maze, the player opens the vent and the party goes in.
-
-**Objectives:** Fix the pulley system to get the door open. Press all the buttons on the maze to open the door. Push the box and open the vent with a screwdriver.
-
-**Enemies:** hand puppets, hand-rod puppets/cultists
-
-**Items:** Fuse, screwdriver
-
-**Characters:** Zero, Sophie, Imp (if in party), Weird Wizard Man
-
-**Music and SFX:** -
-
-**Reference to BGM y SFX: -
-
-
-### Circus (floor 4)
-![floor4](https://user-images.githubusercontent.com/99959289/224575559-078ca373-0dd1-451a-90ce-dd6efe130699.jpg)
-
-World 1, final level. After going into the vents
-
-**Description:** The room is mostly dark, if Imp is with the party they’ll say that they’ve never been so deep within the circus. The room has a small low light that goes lower periodically, when at its lowest, eyes and hands can be seen.
-
-Using the fuses found in levels before, the player activates the lights completely and sees the portal, the party starts going over there but before they can get to it the light turns off completely. The puppet master can be seen in all its glory.
-
-After defeating the puppet master the zone is freed and there are no more enemies, players can choose to go back and talk to the NPCs. 
-When going to the portal they go to the next world. In the case of the demo, the game ends here
-
-**Objectives:** Turn on the lights. Defeat The Puppet Master. Get to the portal
-
-**Enemies:** The Puppet Master
-
-**Items:** Number the items the player or the enemies can use and that appear in this level. If no items appear, this can be omitted.
-
-**Characters:** The characters that appear in this, similarly, this camp can be omitted if there aren’t any.
-
-**Music and SFX:** -
-
-**Reference to BGM y SFX:** -
-
 ## Progression
 Every character has a purpose in the learning process of the player, as well as giving the player information about their relationships between the other characters, the player and themselves.
 
