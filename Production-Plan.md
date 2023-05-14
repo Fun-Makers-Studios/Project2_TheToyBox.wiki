@@ -24,9 +24,9 @@ For the production of _The Toy Box_, we decided to organize our project into Mil
 
 As a result, we have a total of three milestones: the Vertical Slice, the Alpha, and the Gold. The total estimated work time for the final release is about 14 weeks. In the following table, for each milestone, all implemented features in the game will be noted down in the corresponding department.
 
-![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Milestones_17.04.2023.png?raw=true)
+![](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/main/Wiki/ProductionPlan/Milestones_15.05.2023.png?raw=true)
 
-`Milestones Table as of 17/04/2023`
+`Milestones Table as of 15/04/2023`
 
 > Check [milestones table](https://docs.google.com/spreadsheets/d/1c5ParAKdWE1rBDI2RgRmEIum3GrevBPP2L0BSUJouq4/edit?usp=sharing) for further updates.
 
