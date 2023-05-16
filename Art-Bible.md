@@ -91,9 +91,9 @@ Pixel Art
 
 Most characters will have 2 levels of detail:
 
- - _World:_ Full-body sprite with a full set of animation for both map exploration and combat. 
+ - _World:_ Smaller sprite with a full set of movement animation. 
 
- - _Portrait:_ Whenever a character talks, a sprite of their face will appear in the dialog box with a greater level of detail.
+ - _Combat:_ More detailed sprite of the characters in a battle position with a set of attack animations.
 
 ## Camera
 
