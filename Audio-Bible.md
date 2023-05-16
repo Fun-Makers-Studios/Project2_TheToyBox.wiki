@@ -33,6 +33,7 @@ To show who is really controlling the combats, the track is mainly consisted by 
 
 [Click here to see the track.](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/Art_Music/TheToyBox_Template/Output/Assets/Audio/Music/Battle.ogg)
 
+
 #### Town
 This track is the first one with a characteristic style, as it is the first one that appears in a zone ruled by toys. As the first area is ruled by Muppets, the first area is played by different instruments that can be seen in an orchestra. The first tracks are played by stringed instruments (Violins, Violas, and Cellos), as one of the features that appear in the art, specially in Town, is that all the puppets are ruled by strings. As the story progresses, stringed instruments will continue to appear in the tracks, but as brass instruments will be added (horns, trumpets, and trombones) will be added, to represent the entrance and the progression of the party in the circus.
 
@@ -40,11 +41,16 @@ This track only features stringed instruments, as it is the first one of the Mup
 
 [Click here to see the track.](https://github.com/Fun-Makers-Studios/Project2_TheToyBox/blob/Art_Music/TheToyBox_Template/Output/Assets/Audio/Music/town.ogg)
 
+
 #### House
 String instruments and an easy melody. The player is still in town, so the leitmotiv does not have a great appearance here.
 
+[Click here to see the track.](https://drive.google.com/file/d/1CE61LI1W9QvgJLwAJgymo2VI70i2QFwJ/view?usp=share_link)
+
+
 #### Dungeons
 Chaotic, creepy and with different melodies. The track features different brass instruments to show the enter of the circus. It also portrays the leitmotiv at the start of the track, to show the beginning of the journey to the final boss.
+
 
 Inspired in:
 - "Circus - Theme Song"
@@ -53,11 +59,18 @@ Inspired in:
 - "The Meat Juice", from the videogame "Psychonauts"
 - "THE WORLD REVOLVING", from the videogame "Deltarune the videogame "Deltarune
 
+[Click here to see the track.](https://drive.google.com/file/d/1tUM99JVdnw7LQyASgPtvuVZiVn4xJp5V/view?usp=share_link)
+
+
 #### Options
 Calm, short and easy melody as it is supposed to be heard for a short time when the player is seeing the options menu.
 
+[Click here to see the track.](https://drive.google.com/file/d/1BS8poZu2VFdZ2OPictPbXOhKDJ29uAEv/view?usp=share_link)
+
 #### What
 Ending song. The use of reverb in this song is to portray a creepy feeling and not remark the melody of the track, as it is more important whether if you have lost or won.
+
+[Click here to see the track.](https://drive.google.com/file/d/1KI6On2zUL1w6PzNd6_eBAKmN_znJahrW/view?usp=share_link)
 
 ## Sound Effects
 Sound effects are more electronic than the tracks, as it does not require a melody for them but short, recognizable sounds to give feedback to the player to what is happening on screen. Because of this, we used sounds that resembled toys, but that could sound more electronic than other melodic instruments used in the tracks, so it could create the effect of pressing a button of a robot toy and help the player recognize the sounds of the UI than the ones that could sound in the tracks.
