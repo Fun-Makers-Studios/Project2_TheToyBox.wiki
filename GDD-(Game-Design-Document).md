@@ -28,23 +28,6 @@ The game will be seen from a 2D RPG view (top down view of the map, side view of
 ![gamestate](https://user-images.githubusercontent.com/99959289/224577903-d892327b-96eb-4378-8b58-a8b1aa5a93c9.png)
 
 ## Levels
-### The store
-![store](https://user-images.githubusercontent.com/99959289/224575587-63f76e1e-4623-4128-98f2-305c923f76b1.jpg)
-
-Introduction level
-
-**Description:** A gigantic toy store, with many shelves and some elaborate displays. Every display corresponds to one of the zones of the toy world. There, the player will be able to walk around and talk to their friends who are each looking at the zone that they’ll later be sent to. In some of the shelves there is stuff the player can grab, that will be transformed into items and weapons after entering the world of toys. After looking at the circus display, the player is sent to the toy world
-
-**Objectives:** Explore the toy store, inspect the displays
-
-**Items:** TBD
-
-**Characters:** Zero, Sophie, Ashley, Gabriel, Johnny
-
-**Music and SFX:** -
-
-**Reference to BGM and SFX:** -
-
 
 ### The town
 ![imagen](https://user-images.githubusercontent.com/99729800/232592566-360c537d-d001-4ff0-ad46-a940454f38e9.png)
