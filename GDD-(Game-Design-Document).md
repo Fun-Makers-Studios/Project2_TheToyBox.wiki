@@ -1,6 +1,6 @@
 # GDD (Game Design Document)
 ## Summary
-The Toy Box is a role playing game in which a group of friends go into a gigantic toy store that has recently settled in town at the request of the main character’s little sister, when the group goes in they find themselves surrounded by shelves filled with toys and games for all ages and some incredible displays but there is no one inside; the group goes to explore the store separately. Zero (the player character) goes with their little sister, Sophi, and they find a table with an incredible display of puppets and stuffed animals in a circus scene. While looking at it they hear someone behind them and before being able to see anything are both transported to another place, they've been sent into the world they were just looking at.
+The Toy Box is a role playing game in which a group of friends go into a gigantic toy store that has recently settled in town at the request of the main character’s little sister, when the group goes in they find themselves surrounded by shelves filled with toys and games for all ages and some incredible displays but there is no one inside; the group goes to explore the store separately. Zero (the player character) goes with their little sister, Sophie, and they find a table with an incredible display of puppets and stuffed animals in a circus scene. While looking at it they hear someone behind them and before being able to see anything are both transported to another place, they've been sent into the world they were just looking at.
 
 In Toy Box, players will travel through the four zones of the world, each of these zones will have a different theme. While exploring the world, players will find many different characters, some friendly and some not, while trying to get all of their group back together and get back to the real world.
 
@@ -139,7 +139,7 @@ Johnny is the last character of the friend group to be introduced, and so the fi
 #### Zero
 **Character name:** Zero 
 
-**Description:** Curly haired brunette boy with a green cap, a purple jacket, a green and black striped shirt, jeans and sneakers.
+**Description:** Curly haired brunette with a green cap, a purple jacket, a green and black striped shirt, jeans and sneakers.
 
 **Image:**
 
